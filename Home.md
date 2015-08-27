@@ -2,7 +2,7 @@
 
 ### Issues
 
-## General
+#### General
 Carefully check for existing Issues; comment rather than opening a new Issue if possible. It may be advisable to sent email to the Arctos Group or Advisory Committee in conjunction with filing an Issue, but email (which becomes lost, diluted, or ignored) is never a suitable replacement for Issues.
 
 Carefully check similar issues for similarities. It may be more appropriate to comment on an existing issue.
