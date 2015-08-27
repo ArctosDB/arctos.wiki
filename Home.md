@@ -14,18 +14,23 @@ When filing an issue that you don't intend to fix immediately, leave Assignee bl
 Assign one of the following Milestones to every Issue. Adding Milestones to Issues lacking them should be a priority for everyone.
 
 * Needs Discussion: The path to implementation is unclear.
-* Next Task: The development needed is well-defined and accepted; just needs code written
-* Wish List: Major development, or development requiring major funding.
-* Active Development: Code is being written. Use this as development begins; make sure an Assignee is listed.
 * Active Discussion: The AC has begun discussions, or emails have been sent to the Arctos group.
-* Wont Fix: The Issue has closed without action; use only for Closed Issues.
+* Next Task: The development needed is well-defined and accepted; just needs code written.
+* Active Development: Code is being written. Use this as development begins; make sure an Assignee is listed.
+* Wish List: Major development, or development requiring major funding.
+* Wont Fix: The Issue has closed without action; use only for Closed Issues. Leave verbose comments when using this.
 
 #### Status
 Please mark all resolved Issues as Closed.
 
 ### Labels
 
-Use as appropriate. Note that the functionality built into Labels at Google Code has mostly been replaced by Milestones.
+Note that the functionality built into Labels at Google Code has mostly been replaced by Milestones. Please update this document before using any Labels not described below.
+
+* Priority-Critical: Issue is causing major problems; corrupting data, crashing servers, etc.
+* Priority-High: Issue is actively preventing progress.
+* Priority-Normal: Standard Issue
+* Priority-Low: Needs fixed/implemented/discussed, eventually.
 
 ### Table of Contents
 Look right for subpage tree!
