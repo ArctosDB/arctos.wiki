@@ -27,14 +27,14 @@ Please mark all resolved Issues as Closed.
 
 Note that the functionality built into Labels at Google Code has mostly been replaced by Milestones. Please update this document before adding any Labels not described below.
 
-## Priority Labels
+#### Priority Labels
 
 * Priority-Critical: Issue is causing major problems; corrupting data, crashing servers, etc.
 * Priority-High: Issue is actively preventing progress.
 * Priority-Normal: Standard Issue
 * Priority-Low: Needs fixed/implemented/discussed, eventually.
 
-** Classification Labels
+#### Classification Labels
 * Type-Bug: Issue is related to defective existing code. Example: The "save" button does not.
 * Type-Enhancement: Issue is a request for additional or improved functionality. Example: An idea for improving efficiency; a new type of data.
 * Type-Performance: Issue is a request for tuning. Example: An important query times out.
