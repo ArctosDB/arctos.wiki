@@ -5,12 +5,12 @@
 #### General
 Carefully check for existing Issues; comment rather than opening a new Issue if possible. It may be advisable to sent email to the Arctos Group or Advisory Committee in conjunction with filing an Issue, but email (which becomes lost, diluted, or ignored) is never a suitable replacement for Issues.
 
-Carefully check similar issues for similarities. It may be more appropriate to comment on an existing issue.
+Carefully check similar issues for similarities. It may be more appropriate to comment on an existing issue. Reference related issues with hashtag-issuenumber (#99999).
 
-## Assignee
+#### Assignee
 When filing an issue that you don't intend to fix immediately, leave Assignee blank. It's fair game for everyone else to ignore "assigned" issues.
 
-###Milestones
+#### Milestones
 Assign one of the following Milestones to every Issue. Adding Milestones to Issues lacking them should be a priority for everyone.
 
 * Needs Discussion: The path to implementation is unclear.
@@ -18,8 +18,14 @@ Assign one of the following Milestones to every Issue. Adding Milestones to Issu
 * Wish List: Major development, or development requiring major funding.
 * Active Development: Code is being written. Use this as development begins; make sure an Assignee is listed.
 * Active Discussion: The AC has begun discussions, or emails have been sent to the Arctos group.
+* Wont Fix: The Issue has closed without action; use only for Closed Issues.
 
+#### Status
+Please mark all resolved Issues as Closed.
 
+### Labels
+
+Use as appropriate. Note that the functionality built into Labels at Google Code has mostly been replaced by Milestones.
 
 ### Table of Contents
 Look right for subpage tree!
