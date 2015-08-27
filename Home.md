@@ -1,13 +1,25 @@
 ## Welcome to the Arctos wiki!
 
-### Filing Issues
-When filing an issue that you don't intend to fix immediately, leave Owner blank. It's fair game for everyone else to ignore "owned" issues.
-Carefully check similar issues for similarities. It may be more appropriate to comment on an existing issue.  
+### Issues
 
-### Claiming Issues
-To claim an issue, add yourself as Owner.
-When you actually begin working on an issue, change Status to Started.
-Carefully check similar issues for similarities. It may be worthwhile to merge or split issues. Group issues according to the code involved - many dissimilar pages share code.
+## General
+Carefully check for existing Issues; comment rather than opening a new Issue if possible. It may be advisable to sent email to the Arctos Group or Advisory Committee in conjunction with filing an Issue, but email (which becomes lost, diluted, or ignored) is never a suitable replacement for Issues.
+
+Carefully check similar issues for similarities. It may be more appropriate to comment on an existing issue.
+
+## Assignee
+When filing an issue that you don't intend to fix immediately, leave Assignee blank. It's fair game for everyone else to ignore "assigned" issues.
+
+###Milestones
+Assign one of the following Milestones to every Issue. Adding Milestones to Issues lacking them should be a priority for everyone.
+
+* Needs Discussion: The path to implementation is unclear.
+* Next Task: The development needed is well-defined and accepted; just needs code written
+* Wish List: Major development, or development requiring major funding.
+* Active Development: Code is being written. Use this as development begins; make sure an Assignee is listed.
+* Active Discussion: The AC has begun discussions, or emails have been sent to the Arctos group.
+
+
 
 ### Table of Contents
 Look right for subpage tree!
