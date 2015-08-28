@@ -1,7 +1,7 @@
 #### General
-Carefully check for existing Issues, including Closed Issues; comment or re-open rather than opening a new Issue if possible. If the new Issue is partially related to an existing Issue, create references with hashtag-issuenumber (#99999).
+Carefully check for existing Issues, including Closed Issues; comment or re-open rather than opening a new Issue if possible. If the new Issue is only partially related to an existing Issue, create references with hashtag-issuenumber (#99999).
 
-It may be advisable to sent email to the Arctos Group or Advisory Committee in conjunction with filing an Issue, but email (which becomes lost, diluted, or ignored) is never a suitable replacement for filing an Issue.
+It is advisable to send email to the Arctos Group or Advisory Committee in conjunction with filing an Issue, but email (which becomes lost, diluted, or ignored) is never a suitable replacement for filing an Issue.
 
 #### Assignee
 When filing an issue that you don't intend to fix immediately, leave Assignee blank. It's fair game for everyone else to ignore "assigned" issues.
@@ -35,3 +35,11 @@ Note that the some of the functionality built into Labels at Google Code has bee
 * Type-Enhancement: Issue is a request for additional or improved functionality. Example: An idea for improving efficiency; a new type of data.
 * Type-Performance: Issue is a request for tuning. Example: An important query times out.
 * Type-Data: Issue refers to data, not application. Example: A spelling error in a code table is found.
+
+#### Useful Filters
+
+* [Open "Next Task" Issues](https://github.com/ArctosDB/arctos/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Next+Task%22) are those which are ready for implementation. GitHub has no voting system, but please leave a "+1" (or more) comment to help us prioritize these.
+* [Open "Needs Discussion" Issues](https://github.com/ArctosDB/arctos/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Needs+Discussion%22) are those which sufficient information to proceed is not available. Please start a discussion (with the Advisory Committee or Arctos Group), and leave a link to the discussion in the comments.
+* [Open "Active Discussion" Issues](https://github.com/ArctosDB/arctos/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Active+Discussion%22) are those which are currently being discussed, or more often those for which discussions have stalled. Please join the discussion, or leave a comment if you cannot locate the Issue.
+* [Open uncategorized Issues](https://github.com/ArctosDB/arctos/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone) require a Milestone; please assign one.
+ 
