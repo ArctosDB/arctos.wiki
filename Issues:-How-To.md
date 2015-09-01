@@ -11,7 +11,7 @@ Assign one of the following Milestones to every Issue. Adding Milestones to Issu
 
 * Needs Discussion: The path to implementation is unclear and requires discussion by involved parties, the Advisory Committee, and/or the Arctos Group.
 * Active Discussion: The Advisory Committee has begun discussions, or emails have been sent to the Arctos group.
-* Next Task: The development needed is well-defined and accepted; just needs code written.
+* Next Task: The development needed is well-defined and accepted; just needs code written.  __Developers are unlikely to look at anything else, so please open or participate in discussions to help get the Issues important to you categorized here.__
 * Active Development: Code is being written. Use this as development begins; make sure an Assignee is listed.
 * Wish List: Major development, or development requiring major funding.
 * Wont Fix: The Issue has closed without action. Leave verbose comments when using this.
