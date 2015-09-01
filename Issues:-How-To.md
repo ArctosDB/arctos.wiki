@@ -3,6 +3,8 @@ Carefully check for existing Issues, including Closed Issues; comment or re-open
 
 It is advisable to send email to the [Arctos Group](https://groups.google.com/forum/#!forum/Arctos) or [Advisory Committee](https://groups.google.com/forum/#!forum/arctos-ac) in conjunction with filing an Issue, but email (which becomes lost, diluted, or ignored) is never a suitable replacement for filing an Issue.
 
+Be verbose and specific. Include URLs, screenshots, specific examples, and anything else that might help re-create the Issue. Do not assume the person trying to fix an Issue will have access to your inbox or memories.
+
 #### Assignee
 When filing an issue that you don't intend to fix immediately, leave Assignee blank. It's fair game for everyone else to ignore "assigned" issues.
 
