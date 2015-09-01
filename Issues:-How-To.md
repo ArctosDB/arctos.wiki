@@ -1,7 +1,7 @@
 #### General
 Carefully check for existing Issues, including Closed Issues; comment or re-open rather than opening a new Issue if possible. If the new Issue is only partially related to an existing Issue, create references with hashtag-issuenumber (#99999).
 
-It is advisable to send email to the Arctos Group or Advisory Committee in conjunction with filing an Issue, but email (which becomes lost, diluted, or ignored) is never a suitable replacement for filing an Issue.
+It is advisable to send email to the [Arctos Group](https://groups.google.com/forum/#!forum/Arctos) or [Advisory Committee](https://groups.google.com/forum/#!forum/arctos-ac) in conjunction with filing an Issue, but email (which becomes lost, diluted, or ignored) is never a suitable replacement for filing an Issue.
 
 #### Assignee
 When filing an issue that you don't intend to fix immediately, leave Assignee blank. It's fair game for everyone else to ignore "assigned" issues.
