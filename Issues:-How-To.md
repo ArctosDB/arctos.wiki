@@ -5,6 +5,7 @@ It is advisable to send email to the [Arctos Group](https://groups.google.com/fo
 
 Be verbose and specific. Include URLs, screenshots, specific examples, and anything else that might help re-create the Issue. Do not assume the person trying to fix an Issue will have access to your inbox or memories.
 
+[Click here to file a new Issue](https://github.com/ArctosDB/arctos/issues/new)
 #### Assignee
 When filing an issue that you don't intend to fix immediately, leave Assignee blank. It's fair game for everyone else to ignore "assigned" issues.
 
