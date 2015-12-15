@@ -1,4 +1,9 @@
 #### General
+
+##### Why is everyone ignoring me?
+Issues with no prioritization or milestone are unlikely to be dealt with in a timely manner. Please read this entire document, and become active in discussing and categorizing Issues which are important to you.
+
+##### Filing
 Carefully check for existing Issues, including Closed Issues; comment or re-open rather than opening a new Issue if possible. If the new Issue is only partially related to an existing Issue, create references with hashtag-issuenumber (#99999).
 
 It is advisable to send email to the [Arctos Group](https://groups.google.com/forum/#!forum/Arctos) or [Advisory Committee](https://groups.google.com/forum/#!forum/arctos-ac) in conjunction with filing an Issue, but email (which becomes lost, diluted, or ignored) is never a suitable replacement for filing an Issue.
@@ -6,6 +11,7 @@ It is advisable to send email to the [Arctos Group](https://groups.google.com/fo
 Be verbose and specific. Include URLs, screenshots, specific examples, and anything else that might help re-create the Issue. Do not assume the person trying to fix an Issue will have access to your inbox or memories.
 
 [Click here to file a new Issue](https://github.com/ArctosDB/arctos/issues/new)
+
 #### Assignee
 When filing an issue that you don't intend to fix immediately, leave Assignee blank. It's fair game for everyone else to ignore "assigned" issues.
 
