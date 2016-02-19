@@ -69,21 +69,21 @@ Data Entry Breakdown…
 * “Georeference Protocol” is a dropdown menu where you will select “not recorded”.
 * “Dec Lat” is the latitude value in decimal degrees found on the data sheet.
 * “Dec Long” is the longitude value in decimal degrees found on the data sheet.
+* **Note:** If the verbatim locality is vague, you may need to go digging for lat / long coordinates and district. 
+* To do this, try your best to find the location given in google maps. It should give you a lat/long if you click on the map. 
+* To find district, use this website: http://www.michigan.gov/dnr/1,1607,7-153-10371_14793-30743--,00.html
+* Type in the lat/long in this section and click [geolocate] in blue, located at the top of this section right next to where you choose your Original lat/long units.
+* This will give you a map of the general location of your lat/long units. 
+* You can move the green dot marker anywhere you want for a more precise location and can also edit your max error here.
+* To edit max error, click on the green dot marker and a box will pop up where you can choose “edit uncertainty” 
 
-Note:
-If the verbatim locality is vague, you may need to go digging for lat / long coordinates and district. 
-To do this, try your best to find the location given in google maps. It should give you a lat/long if you click on the map. 
-To find district, use this website: http://www.michigan.gov/dnr/1,1607,7-153-10371_14793-30743--,00.html
-Type in the lat/long in this section and click [geolocate] in blue, located at the top of this section right next to where you choose your Original lat/long units.
-This will give you a map of the general location of your lat/long units. 
-You can move the green dot marker anywhere you want for a more precise location and can also edit your max error here.
-To edit max error, click on the green dot marker and a box will pop up where you can choose “edit uncertainty” 
-Parts
-List all the parts collected from the specimen.
-Again, you can press the Tab key and a small window will pop up with a list to select from. Choose the most appropriate one, ie; h,k,lu,spl (frozen) instead of just h,k,lu,spl
-“Condition” correlates to the circled number on the data sheet for “Tissue Condition”. 
-“Disposition” is another drop down menu from which you will always select “in collection” unless indicated otherwise. 
-“#” is the number of samples kept of the part. This will almost always be a 1 unless of course indicated otherwise. 
-All finished!
-Now you will want to click on “Save This As A New Record” in the bottom left hand side of the page in the blue box. 
-Your data sheet will then be put into the bulkloader and await approval. 
+**Parts**
+* List all the parts collected from the specimen.
+* Again, you can press the Tab key and a small window will pop up with a list to select from. Choose the most appropriate one, ie; h,k,lu,spl (frozen) instead of just h,k,lu,spl
+* “Condition” correlates to the circled number on the data sheet for “Tissue Condition”. 
+* “Disposition” is another drop down menu from which you will always select “in collection” unless indicated otherwise. 
+* “#” is the number of samples kept of the part. This will almost always be a 1 unless of course indicated otherwise. 
+
+**All finished!**
+* Now you will want to click on “Save This As A New Record” in the bottom left hand side of the page in the blue box. 
+* Your data sheet will then be put into the bulkloader and await approval.
