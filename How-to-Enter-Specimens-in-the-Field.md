@@ -4,8 +4,8 @@
 Before going into the field, you need to prepare a **bulkload** spreadsheet for bulkloading specimens. Fill in all the information you need other than what is collected in the field. This will save on time. 
 
 The following is what should be filled out before going into the field. (in order of top to bottom, not left to right).
-* <u/COLLECTION_OBJECT_ID/> 1 -- ~200 should just about cover the total catch.	
-* <u/DATUM> World Geodetic System 1984
+* u/COLLECTION_OBJECT_ID/ 1 -- ~200 should just about cover the total catch.	
+* u/DATUM/ World Geodetic System 1984
 ENTEREDBY
 	“your name”	GEOREFERENCE_SOURCE
 	global positioning system (transcription)
