@@ -1,6 +1,6 @@
 Manage Data > Object Tacking > Find Container
 
-Several samples collected in the field are contained in vials, cryovials, envelopes and boxes that facilitate their manipulation. Some of these samples can be dried, frozen, or preserved in ethanol for long term preservation and use. These items can be organized into cabinets, compactors and freezers and their organization may be tracked with the use of barcodes.  
+**Several samples collected in the field are contained in vials, cryovials, envelopes and boxes that facilitate their manipulation. Some of these samples can be dried, frozen, or preserved in ethanol for long term preservation and use. These items can be organized into cabinets, compactors and freezers and their organization may be tracked with the use of barcodes.**  
 For efficiency, every vial, cryovial, envelope or box must have its own unique barcode before assigning them to a long term slot in the permanent collection. Below, the reader will find a short explanation on the steps to follow to maximize the efficiency of the process.               
 * In the database, search for the container (in this example a freezer box) you wish to put the cryovials in. This is done by selecting “freezer box” under the tab Container Type.   
 * Click on the box next to your container, a list of details will pop up in the right of the page.
