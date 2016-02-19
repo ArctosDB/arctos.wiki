@@ -10,6 +10,7 @@ Note that the background should be green. If it is not, for some reason Arctos w
 To get a green screen try using different browsers. For instance, I can only enter data when using Google Chrome while the lab computer works using Internet Explorer. 
 
 Data Entry Breakdown…
+
 **Cat Item IDs**
 * “Coln” should already be filled in with the collection you are entering data for. 
 * “Cat#” is the specimen’s institutional catalog number.
