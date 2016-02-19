@@ -10,6 +10,8 @@
 
 [**How to Enter Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Data)
 
+[**How to Enter Specimens in the Field**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Specimens-in-the-Field)
+
 [**How to Invite an Operator**](https://github.com/ArctosDB/arctos/wiki/How-to-invite-an-Operator)
 
 [**How to Make an Accession**](https://github.com/ArctosDB/arctos/wiki/How-to-make-an-Accession)
