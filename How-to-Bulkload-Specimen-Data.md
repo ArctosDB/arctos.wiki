@@ -1,4 +1,5 @@
-How to Edit an Individual Specimen     
+**How to Edit an Individual Specimen**     
+
 Change the Catalog Number of a Specimen Record 
 •	Sign in  
 •	Search for the specimen record you wish to edit  
