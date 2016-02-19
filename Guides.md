@@ -2,7 +2,7 @@
 
 [**How to Assign Cryovials to Positions Within a Box**](https://github.com/ArctosDB/arctos/wiki/How-to-assign-cryovials-to-positions-within-a-box)
 
-[**How to Bulkload Barcodes to Specimen Parts**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts
+[**How to Bulkload Barcodes to Specimen Parts**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
 [**How to Create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
 
