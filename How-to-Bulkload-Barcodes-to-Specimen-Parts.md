@@ -17,11 +17,11 @@ This will bring you to a new page that allows you to download a CSV template; or
 * Put the type of container you want here. (i.e. skin=tag, skeleton/skull=vial).
 * BARCODE   
 * Desired barcode   
-* NOTE: The barcodes you wish to use must be made into containers BEFORE you assign them to specimen parts. (See “Making Containers” page in How To Arctos).    
+NOTE: The barcodes you wish to use must be made into containers BEFORE you assign them to specimen parts. (See “Making Containers” page in How To Arctos).    
 Before uploading the excel file that has been created, one must delete the return space at the bottom of the text. This is done by opening the file in any text reading program, scroll down to the bottom of the file, delete the return space and save. Excel automatically adds this space and it is NOT compatible with Arctos.     
 Once saved the file can be uploaded, make certain there is a dialog window that saying “Success!”   
 If there is no "Success" legend, you may wish to search for the specimens entered in Arctos to strat troubleshooting the issue. Here a few things to check for:   
-* Check to see if the specimen exists. Sometimes things get missed, if that is the case, delete this specimen from your excel file and re-upload it. (Make sure to keep a log of those specimens that are not entered in to Arctos).    
+* Make sure the specimen exists. Sometimes things get missed, if that is the case, delete this specimen from your excel file and re-upload it. (Make sure to keep a log of those specimens that are not entered in to Arctos).    
 * Check to see what the specimen is categorized as. For example, one may think it is a “skin” while it is categorized as “study skin” or “flat skin”.    
 * The container type might need to be changed. You can only use a container type category that exists within Arctos such as vial, tag, cryovial, etc.
 * Re-upload the file, this time it should go through.    
