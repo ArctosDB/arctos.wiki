@@ -1,6 +1,6 @@
 #### General
 
-##### ¿ Why is everyone ignoring me ?
+##### Why is everyone ignoring me ?
 Issues with no prioritization or milestone are unlikely to be dealt with in a timely manner. Please read this entire document, and become active in discussing and categorizing Issues which are important to you.
 
 ##### Filing
