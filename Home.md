@@ -1,6 +1,6 @@
 ## ¡Welcome to the Arctos wiki!
 
-### [Issues](https://github.com/ArctosDB/arctos/wiki/Issues:-How-To)
+### [Issues - how to do things](https://github.com/ArctosDB/arctos/wiki/Issues:-How-To)
 
 
 
