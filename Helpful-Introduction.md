@@ -18,6 +18,8 @@ After you familiarize yourself with Arctos, you can change and refine your searc
 2.	Leave all the fields at their default, except in the second section down, Identification and Taxonomy, type house mouse in the field for Any Taxonomic Element. Hit the Search button in the bottom left corner.
 3.	You should retrieve 4700 records, in a table that looks like this:
 
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/SG2.png?raw=true)
+
 As you can see, the default information displayed is the catalog number, species, locality, date, and decimal degrees (latitude and longitude).
 
 4.	To narrow our search go back to the search page by clicking the “Search” in the top left of the screen, just under the bear.
@@ -28,12 +30,15 @@ c.	in the Locality section, enter New Mexico in the Any Geographic Element Field
 d.	in the Date/Collector section, change the dropdown menu to Preparator and in the field type in Bell
 Your fields should look like this:
 
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/SG3.png?raw=true)
+
 6.	Click the search button again.
 7.	This time you should retrieve a much smaller number of records.  There are 29 chipmunks collected in New Mexico prepared by someone with the last name Bell. 
 8.	In the top left hand corner of the screen, under Records . . .  change the drop down so that records 1-29 are displayed.
 9.	Now click on the blue “Customize Form” button in the middle on the top of the table.  A window will pop up.
 10.	Under “Locality”, click the box for county and scroll down that window and click the box for state_prov.  Under “Random” click the box for collectors and parts.
 
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/SG4.png?raw=true)
 
 11.	Click “Close and Refresh” in the top right corner of the window.  
 12.	You now have a lot more information about each specimen.  This is just an example of what you can find in Arctos, there is much more information you can access.  Do some searches using the different search criteria and changing the fields around.
