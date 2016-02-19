@@ -1,4 +1,4 @@
-![](https://upload.wikimedia.org/wikipedia/commons/1/17/Fred_the_Bassador.jpg)
+![](http://arctosdb.files.wordpress.com/2014/12/cropped-wp-colorbanner_solution.png)
 ## ¡Welcome to the Arctos wiki!
 
 ### [Issues - how to do things](https://github.com/ArctosDB/arctos/wiki/Issues:-How-To)
