@@ -22,7 +22,7 @@ Create Accession is a page where you can enter information required to create a 
 * Provide a brief explanation of the specimens and data that will be associated with this accession. For example, “salvaged roadkill mammals contributed during 2015”, “specimens collected during 2016 Mongolia expedition”, “wolf skulls received from MI Department of Natural Resources in 2017”.
 
 **Received From:** 
-* Provide the Agent name for the person or entity who has primary responsibility for the specimens that are part of the Accession.  For example, if the specimens are from a trapping trip you might identify the expedition leader.  If appropriate you can also identify an organization (e.g., Michigan DNR) as the source of the specimens. Note that if the person or entity to be named has not yet been defined as an Agent within Arctos then they will need to be given an Agent identity.  Remember to check carefully for an existing Agent identity before creating a new one so as to avoid duplication.  
+* Provide the Agent name for the person or entity who has primary responsibility for the specimens that are part of the Accession.  For example, if the specimens are from a trapping trip you might identify the expedition leader.  If appropriate you can also identify an organization (e.g., Michigan DNR) as the source of the specimens. Note that if the person or entity to be named has not yet been defined as an Agent within Arctos then they will need to be created as an Agent.  See the How to Create Agents guide.
 
 **From Agency:**
 * If the “Received From” is a person, identify their agency here. E.g., Received From: Kurt E. Galbreath; Agency: Northern Michigan University.  This field does not require controlled vocabulary (e.g., you do not need to provide a specific Agent).  
@@ -34,7 +34,7 @@ Create Accession is a page where you can enter information required to create a 
 * This stands for “Estimated Count”.  Provide an estimate of the number of specimens that can be expected under the accession.
 
 **Remarks:** 
-* This provides an area for you to expand on additional information about the accession here.  For example, you might provide information about the availability of documents associated with the accession (e.g., collecting permits, maps, etc.), or contact information for people/entities associated with the accession.
+* This provides an area for you to expand on additional information about the accession here.  For example, you might provide information about the availability of documents associated with the accession (e.g., collecting permits, maps, etc.), or contact information for people/entities associated with the accession. Also provide a location or status of the specimens and specimen data (e.g., specimens reside in the mammals lab freezer, data is in the digital and paper accession file.
 
 **Entry Date:** 
 * This is by default the date that you create the accession. 
