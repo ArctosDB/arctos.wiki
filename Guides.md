@@ -1,7 +1,7 @@
 ![](http://arctosdb.files.wordpress.com/2014/12/cropped-wp-colorbanner_solution.png)
 ### Below you can find links to guides for a variety of tasks in Arctos.
 
-[**How to Assign Cryovials to Positions Within a Box**](https://github.com/ArctosDB/arctos/wiki/How-to-assign-cryovials-to-positions-within-a-box)
+[**How to Assign Specimens to Positions Within a Container**](https://github.com/ArctosDB/arctos/wiki/How to assign specimens or specimen holders (e.g. cryovials) to positions within a container)
 
 [**How to Bulkload Barcodes to Specimen Parts**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
