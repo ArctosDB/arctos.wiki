@@ -4,11 +4,10 @@
 Before going into the field, you need to prepare a **bulkload** spreadsheet for bulkloading specimens. Fill in all the information you need other than what is collected in the field. This will save on time. 
 
 The following is what should be filled out before going into the field. (in order of top to bottom, not left to right).
-* <uCOLLECTION_OBJECT_ID> 1 -- ~200 should just about cover the total catch.	
-* u/DATUM/ World Geodetic System 1984
-ENTEREDBY
-	“your name”	GEOREFERENCE_SOURCE
-	global positioning system (transcription)
+* **COLLECTION_OBJECT_ID** 1 -- ~200 should just about cover the total catch.	
+* **DATUM** World Geodetic System 1984
+* **ENTEREDBY** “your name”
+* **GEOREFERENCE_SOURCE** global positioning system (transcription)
 OTHER_ID_NUM_TYPE_5	Assuming there is a gps id. (ie; R254 or Bk023)	MAX_ERROR_DISTANCE
 	Usually 10 m 
 Here just put 10
