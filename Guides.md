@@ -20,4 +20,4 @@
 
 [**How to Prepare a Loan**](https://github.com/ArctosDB/arctos/wiki/How-to-prepare-a-loan)
 
-[**How to Edit Coordinates for One Specimen**](https://github.com/ArctosDB/arctos/wiki/How-to-edit-coordinates-for-individual-specimens)
+[**How to Edit Coordinates for One Specimen**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-Coordinates-for-One-Specimen)
