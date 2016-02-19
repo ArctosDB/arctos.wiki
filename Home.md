@@ -1,7 +1,7 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 ## ¡Welcome to the Arctos wiki!
 
-### [Issues - how to do things](https://github.com/ArctosDB/arctos/wiki/Issues:-How-To)
+### [Issues - how to do things](https://github.com/ArctosDB/arctos/wiki/How-to-make-Arctos-work-for-you%3A-Create-an-Issue)
 
 ### [Guides for basic tasks in Arctos](https://github.com/ArctosDB/arctos/wiki/Guides)
 
