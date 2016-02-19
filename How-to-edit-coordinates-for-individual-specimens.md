@@ -16,21 +16,17 @@ IF this locality contains just that 1 specimen
 
 6. edit the coordinates and save (you may need to convert the coordinates to
 
-decimal degrees first, ask google to do this)
+decimal degrees first)
 
 IF the collecting event contains more than 1 specimen
-
-using a mac)
-
-decimal degrees first, ask google to do this)
 
 4. click the "Clone Event and Locality" button
 
 5. edit the coordinates and click save
 
-6. click "Edit Locality" but open in a new tab (hold command then click, when
+6. click "Edit Locality" but open in a new tab (hold command then click, when using a mac)
 
-7. edit the coordinates and save (you may need to convert the coordinates to
+7. edit the coordinates and save (you may need to convert the coordinates to decimal degrees first)
 
 8. in the previous tab (edit Collecting Event) copy the Collecting Event number
 
@@ -48,4 +44,4 @@ decimal degrees first, ask google to do this)
 
 15. click "Save Changes to this Specimen/Event"
 
-time per specimen: 3­8 minutes
+time per specimen: 3-­8 minutes
