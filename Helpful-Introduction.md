@@ -1,6 +1,7 @@
 Introduction to Arctos
 
-About Arctos
+**About Arctos**
+
 Arctos is a multidisciplinary museum based management information system for natural history collections. It combines collection management with public web presence in order to explicitly demonstrate collection usage and integrate with other web services. Arctos is intended to be used by collection managers, curators, collection users, scientists, and anyone interested in collection records.
 Key features include applications for collection management and object tracking, tools and services for data visualization and mapping (e.g., using BerkeleyMapper, BioGeomancer), and partnerships with external web resources (e.g., GenBank, Texas Advanced Computing Center) to link records with associated data and media.
 Arctos code is open source, and users form a strong community that contribute to data standards, application enhancements, and improved data quality through sharing of authorities for taxonomy, geography, people names, part types, and other data.
