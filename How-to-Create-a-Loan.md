@@ -4,49 +4,43 @@ To initiate the loan, use the Arctos drop-down menus to select Manage Data > Tra
 
 The following fields will be visible on the Initiate a Loan page:
 
-* **Collection **- Here you will indicate the collection from which specimens will be loaned. Select this from the drop-down menu.
+* **Collection**- Here you will indicate the collection from which specimens will be loaned. Select this from the drop-down menu.
 
 * **Loan Number** - Here you will assign a unique identifier to the loan. On the right side of the screen there should be a box titled “Next Available Loan Number” that provides a list of loan identifiers by collection. To populate the Loan Number field, click on the identifier that corresponds to the relevant collection. The result should be an identifier in the following format: year..collection (e.g., 2016..Mamm). To complete the Loan Number you will need to enter an appropriate value between the two periods (year.#.collection).  For example, the first loan of 2016 from the mammal collection would be denoted 2016.1.Mamm. 
 
-**Authorized By** - Indicate the Agent name for the curator or other individual who is responsible for authorizing the loan.
+* **Authorized By** - Indicate the Agent name for the curator or other individual who is responsible for authorizing the loan.
 
-**To** - Indicate the Agent name of the recipient of the loan.  
+* **To** - Indicate the Agent name of the recipient of the loan.  
 
-In-House Contact:
+* **In-House Contact** - This field will automatically populate with the same name identified in “Authorized By” after the loan is created.  Alternatively, a different contact (e.g., collection manager) could be identified.
 
-Will automatically fill in with the same name in “Authorized By” after the loan is created.
+* **Outside Contact** - This field will automatically population with the same name identified in “To” after the loan is created. Alternatively, a different contact (e.g., collection manager) could be identified.
 
-Outside Contact:
+* **Loan Type** - Here you will indicate the nature of the material that is to be loaned. Commonly used options include:
 
-Will automatically fill in with the same name in “To” after the loan is created.
+   - Returnable: Standard loan. Used when specimens leaving your institution will eventually be returned. 
 
-Loan Type: 
+   - Consumable: Used when specimens will not be returned, for example in the case of tissues loaned for DNA extraction.
 
-In House: Used when specimens are being loaned out to other teachers or students within our institution. 
+   - In House: Used when specimens are being loaned out to other individuals within your institution (e.g., for a class). 
 
-Returnable: Standard loan. Used when specimens are leaving our institution and are planned on being returned. 
+   - Transfer of Custody: Used when specimens are being permanently transferred to another institution. 
 
-Transfer of Custody: Used when specimens are being given to another collection of another institution. 
+* **Loan Status** - Here you will indicate the current status of the loan.  
 
-Loan Status:
+   - In process: This is appropriate after you initiate the loan, but before you ship it. 
 
-Open: Loan still out.
+   - Open: This is the appropriate status for the period during which the loan is still out.
 
-Transaction Date:
+   - Closed: It is appropriate to close the loan after all specimens are returned and re-installed in your collection. 
 
-Automatically filled in with today’s date.
+* **Transaction Date** - This field should automatically populate with the date on which the loan was initiated.
 
-Return Due Date:
+* **Return Due Date** - Click the box and a mini-calendar will drop down. Select the date by which the loan should be returned.
 
-Click box and a mini calendar will drop down. Choose a date the loan will be returned.
+* **Nature of Material** - Provide a description of the loan material: how many specimens, what will be done with them, where they are going, etc. This is also a good place to enter the catalog numbers of the specimens being loaned. 
 
-Nature of Material:
-
-A description of the loan material, what it is for, where it is going, etc.
-
-This is also a good place to enter the catalog numbers of the specimens being loaned. 
-
-When all this is filled out, click “Create Loan” at the bottom of the page. 
+Once all of these fields are completed, click “Create Loan” at the bottom of the page. 
 
 A new page will pop up that allows you to edit the loan if needed as well as add information about a project the loan is being used for.
 
