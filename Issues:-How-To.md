@@ -44,6 +44,10 @@ Note that the some of the functionality built into Labels at Google Code has bee
 * Type-Performance: Issue is a request for tuning. Example: An important query times out.
 * Type-Data: Issue refers to data, not application. Example: A spelling error in a code table is found.
 
+#### Functional Labels
+
+* Assign **Function-Thing** labels to help categorize Issues
+
 #### Useful Filters
 
 Please note: These links are listed roughly in the order in which developers will encounter them. If your issues are not where you want them to be, add or change metadata.
