@@ -1,23 +1,30 @@
-Enter Data
-Enter Data > Data Entry
+**Enter Data > Data Entry**
+
 It will bring you to a page where you can choose what collection to enter data into.
+
 Select the collection you need in the drop down menu under “Begin at…” and click the blue “Enter Data” button next to it. 
+
 You should be brought to the page that lets you enter data. 
+
 Note that the background should be green. If it is not, for some reason Arctos will not let you save your data. 
 To get a green screen try using different browsers. For instance, I can only enter data when using Google Chrome while the lab computer works using Internet Explorer. 
+
 Data Entry Breakdown…
-Cat Item IDs
-“Coln” should already be filled in with the collection you are entering data for. 
-“Cat#” is the specimen’s institutional catalog number.
-If there is a collector or preparator number, use the “CustomID Type” drop down menu. Scroll all the way to the bottom and select “collector number” or “preparator number.”
-“Custom ID” is the specimen’s collector or preparator number, if it has one.
-“Accn” is the Acquisition number that is given to a set of specimens, e.g., 01.2014
-“Entered By” should have your Arctos username already filled in.
-“Status” will always be “waiting approval.” 
-Agents
-“Collector” should be the agent’s name. Fill in the name, hit Tab and you will see a popup; you may have to select the collector if there’s more than one choice. 
-Neat Tip: Click “Copy2All” next to the field you entered the collector’s name into and Arctos will automatically assign that name to all the required fields on the current data sheet.
-Other IDs
+**Cat Item IDs**
+* “Coln” should already be filled in with the collection you are entering data for. 
+* “Cat#” is the specimen’s institutional catalog number.
+* If there is a collector or preparator number, use the “CustomID Type” drop down menu. Scroll all the way to the bottom and select “collector number” or “preparator number.”
+* “Custom ID” is the specimen’s collector or preparator number, if it has one.
+* “Accn” is the Acquisition number that is given to a set of specimens, e.g., 01.2014
+* “Entered By” should have your Arctos username already filled in.
+* “Status” will always be “waiting approval.” 
+
+**Agents**
+* “Collector” should be the agent’s name. Fill in the name, hit Tab and you will see a popup; you may have to select the collector if there’s more than one choice. 
+* **Neat Tip:** Click “Copy2All” next to the field you entered the collector’s name into and Arctos will automatically assign that name to all the required fields on the current data sheet.
+
+**Other IDs**
+
 The only time you need to enter anything in this section is when you have preserved embryos taken from a specimen.
 If that is the case the PARENT’S information goes here. 
 Identification
