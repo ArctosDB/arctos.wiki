@@ -1,5 +1,5 @@
-How to Edit an Individual Specimen  
-Change the Catalog Number of a Specimen Record  
+**How to Edit an Individual Specimen  **
+**Change the Catalog Number of a Specimen Record ** 
 •	Sign in  
 •	Search for the specimen record you wish to edit  
 •	There should be a list of tabs to select from just below the general information and just above the specific information of the specimen.   
@@ -9,7 +9,7 @@ Change the Catalog Number of a Specimen Record
 •	When finished, click “Save Changes”.  
 •	The change will be saved and can be viewed when you run a new search for it.   
 o	If you try to refresh the page Arctos will give you an error message because the catalog number has changed.   
-Give a Barcode to an Existing Specimen in the Database:   
+**Give a Barcode to an Existing Specimen in the Database:**   
 1.	Start at the “Search Specimens” page.   
 2.	Enter in the “Collection” the specimen is in and the specimen’s “Catalog Number” and click “Search”.    
 3.	You should be redirected to a new page which will show the specimen you are looking for if it has been entered into the database.     
