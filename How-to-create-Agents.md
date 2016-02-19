@@ -13,7 +13,6 @@ First off, it is important to check if the agent you want to create already exis
 * Use a full name with middle initial, e.g., Kurt E. Galbreath
 * Next to “Autogenerate name components from preferred name” click the “[ if blank ]” link.
 * Add in any remarks you may have and click “Create Agent.”
-
 * Your new agent will appear on the right hand side of the Agent page you started on. 
 * Scroll down and you can see the things that can be added to this agent.
 
