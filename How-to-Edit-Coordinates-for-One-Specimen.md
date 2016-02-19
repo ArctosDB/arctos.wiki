@@ -1,4 +1,4 @@
-![](http://arctosdb.files.wordpress.com/2014/12/cropped-wp-colorbanner_solution.png)
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 HOW TO EDIT COORDINATES FOR ONE SPECIMEN
 
 1. find the specimen record in Arctos
