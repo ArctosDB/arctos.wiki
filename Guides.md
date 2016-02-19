@@ -9,6 +9,8 @@
 
 [**How to Create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
 
+[**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-create,-edit,-and-find-loans)
+
 [**How to Edit Coordinates for One Specimen**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-Coordinates-for-One-Specimen)
 
 [**How to Enter Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Data)
@@ -20,8 +22,6 @@
 [**How to Make an Accession**](https://github.com/ArctosDB/arctos/wiki/How-to-make-an-Accession)
 
 [**How to Make and Edit Containers**](https://github.com/ArctosDB/arctos/wiki/How-to-Make-and-Edit-Containers)
-
-[**How to Prepare a Loan**](https://github.com/ArctosDB/arctos/wiki/How-to-prepare-a-loan)
 
 [**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
 
