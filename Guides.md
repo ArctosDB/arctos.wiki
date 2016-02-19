@@ -8,6 +8,8 @@
 
 [**How to Create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
 
+[**How to Edit Coordinates for One Specimen**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-Coordinates-for-One-Specimen)
+
 [**How to Enter Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Data)
 
 [**How to Enter Specimens in the Field**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Specimens-in-the-Field)
@@ -20,4 +22,3 @@
 
 [**How to Prepare a Loan**](https://github.com/ArctosDB/arctos/wiki/How-to-prepare-a-loan)
 
-[**How to Edit Coordinates for One Specimen**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-Coordinates-for-One-Specimen)
