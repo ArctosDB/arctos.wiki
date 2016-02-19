@@ -1,3 +1,5 @@
 ### Below you can find links to guides for a variety of tasks in Arctos.
 
 [**How to make an Accession**](https://github.com/ArctosDB/arctos/wiki/How-to-make-an-Accession)
+
+[**How to create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
