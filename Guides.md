@@ -3,3 +3,5 @@
 [**How to make an Accession**](https://github.com/ArctosDB/arctos/wiki/How-to-make-an-Accession)
 
 [**How to create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
+
+[**How to Enter Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Data)
