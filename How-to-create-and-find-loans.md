@@ -40,23 +40,17 @@ The following fields will be visible on the Initiate a Loan page:
 
 * **Nature of Material** - Provide a description of the loan material: how many specimens, what will be done with them, where they are going, etc. This is also a good place to enter the catalog numbers of the specimens being loaned. 
 
-Once all of these fields are completed, click “Create Loan” at the bottom of the page. 
+Once all of these fields are completed, click the “Create Loan” button at the bottom of the page. 
 
-A new page will pop up that allows you to edit the loan if needed as well as add information about a project the loan is being used for.
+A new page will pop up in which you can edit the loan to provide specific information about projects associated with the loan.
 
-Do not fill out the project information unless the loan materials really are involved with a project. 
+### Adding Specimens to the Loan
 
-Add Specimens to Loan
+After you create the loan and the edit page pops up, click the “Add Items” link found at the bottom of the "Edit Loan" box in the menu just below the “Save Edits” button. 
 
-After you create a loan and the edit page pops up, click “Add Items” at the bottom of the page just after “save edits”. 
+The standard specimen search page will appear, but with red letters saying “You are searching for items to add to a loan”
 
-The specimen search page will pop up but with red letters saying “You are searching for items to add to a loan”
-
-Search for specimens like normal.
-
-When Arctos finds your searched specimens, there will be an option next to each specimen’s parts that will allow you to add it to the loan. 
-
-When finished, click “back to loan” at the top of the page just above where it says the number of specimens that were found.
+Search for specimens as you normally would. When Arctos finds your searched specimens, there will be an option next to each specimen’s parts that will allow you to add it to the loan. Select the relevant specimens/parts and then click “Back to Loan” at the top of the page (above the line that indicates the number of specimens that were found).
 
 Find Loans
 
