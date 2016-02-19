@@ -17,3 +17,5 @@
 [**How to Make and Edit Containers**](https://github.com/ArctosDB/arctos/wiki/How-to-Make-and-Edit-Containers)
 
 [**How to Prepare a Loan**](https://github.com/ArctosDB/arctos/wiki/How-to-prepare-a-loan)
+
+[**How to edit coordinates for individual specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-edit-coordinates-for-individual-specimens)
