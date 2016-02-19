@@ -34,7 +34,7 @@ Create Accession is a page where you can enter information required to create a 
 * This stands for “Estimated Count”.  Provide an estimate of the number of specimens that can be expected under the accession.
 
 **Remarks:** 
-* This provides an area for you to expand on additional information about the accession here.  For example, you might provide information about the availability of documents associated with the accession (e.g., collecting permits, maps, etc.), or contact information for people/entities associated with the accession. Also provide a location or status of the specimens and specimen data (e.g., specimens reside in the mammals lab freezer, data is in the digital and paper accession file.
+* This provides an area for you to expand on additional information about the accession here.  For example, you might provide information about the availability of documents associated with the accession (e.g., collecting permits, maps, etc.), or contact information for people/entities associated with the accession. Also provide a location or status of the specimens and specimen data (e.g., specimens reside in the mammal's lab freezer, data is in the digital accession file).
 
 **Entry Date:** 
 * This is by default the date that you create the accession. 
@@ -48,6 +48,6 @@ Create Accession is a page where you can enter information required to create a 
 ### Completing your accession
 Once you are satisfied with all the information you have entered about your new accession, click “Save this Accession” in the pink box at the bottom of the page. 
 
-After saving, the page will refresh and show you an updated layout for your accession documentation. 
+After saving, the page will refresh and show you an updated layout for your accession documentation. At this time you can associate permits or projects with the accession or link barcoded containers to the accession.
 
-You can continue to edit the accession as appropriate, but be sure to click “save changes” at the bottom of the page before leaving the page. 
+Be sure to click “save changes” at the bottom of the page before leaving the page. 
