@@ -52,18 +52,19 @@ The standard specimen search page will appear, but with red letters saying “Yo
 
 Search for specimens as you normally would. When Arctos finds your searched specimens, there will be an option next to each specimen’s parts that will allow you to add it to the loan. Select the relevant specimens/parts and then click “Back to Loan” at the top of the page (above the line that indicates the number of specimens that were found).
 
-Find Loans
 
-Manage Data > Transactions > Find Loan
+### Finding Loans
 
-If the loan has not been closed, there is a nifty little button on the right hand side of this page titled “Find all loans that are not ‘closed’”. Click that and it will bring up all active loans. 
+Use the Arctos drop-down menus to select Manage Data > Transactions > Find Loan
 
-Otherwise, choose “received by” in agent role on the left hand side and enter the loan recipient’s name. (note; this should be the name that is in Arctos.)
+To find loans that have not been closed (i.e., active loans), click the button on the right side of this page titled “Find all loans that are not ‘closed’”.  
+
+Otherwise, choose “received by” in Agent role on the left side of the screen and enter the loan recipient’s name.
 
 When finished, click “Find Loans” and a new page will pop up with a list of all the loans with that name. 
 To view the items in this loan, click “Review Items” at the bottom left of the loan details. 
 
-Edit Loans
+### Editing Loans
 
 Search for a loan.
 
