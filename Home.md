@@ -1,5 +1,5 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
-## Welcome to the Arctos wiki
+## Welcome to the Arctos Wiki
 
 ### [How to make Arctos work for you:Create an Issue](https://github.com/ArctosDB/arctos/wiki/How-to-make-Arctos-work-for-you%3A-Create-an-Issue)
 
