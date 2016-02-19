@@ -1,5 +1,3 @@
-# How to make an Accession
-
 An accession provides a way to organize specimens into related sets. Accessions can be created for any convenient purpose, but the most common use is to make one accession that encompasses the specimens collected through a specific project or source (e.g. a large-scale collecting expedition, all salvaged specimens acquired during a given year, specimens received from an agency). This allows sets of specimens to be tracked easily (e.g., for reporting).
 
 **From the Arctos drop-down menus select Manage Data > Transaction > Create Accession** 
