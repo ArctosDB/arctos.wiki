@@ -39,8 +39,7 @@ The following is what should be filled out before going into the field. (in orde
 * **ATTRIBUTE_DATE_1, etc…** Date of prep
 * **OTHER_ID_REFERENCES_1** self
 
-**Excel trick:** You can quickly fill in multiple cells with the same info without highlighting and dragging multiple times. Only highlight and drag once and then the rest of the cells can be automatically filled in by double clicking the small square at the bottom right hand side of the cell. 
-**Be careful with numbers** If you want all 1’s you might end up with 1, 2, 3… To fix this, fill in two cells with 1 then highlight both of them and double click the box in the bottom right hand corner. 
+**Excel trick:** You can quickly fill in multiple cells with the same info without highlighting and dragging multiple times. Only highlight and drag once and then the rest of the cells can be automatically filled in by double clicking the small square at the bottom right hand side of the cell. Be careful with numbers: If you want all 1’s you might end up with 1, 2, 3… To fix this, fill in two cells with 1 then highlight both of them and double click the box in the bottom right hand corner. 
 
 **Save often to avoid losing progress.**
 
