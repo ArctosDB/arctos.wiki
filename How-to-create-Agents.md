@@ -19,7 +19,7 @@ First off, it is important to check if the agent you want to create already exis
 
 **Agent Names:**
 
-*It is a good idea to add different variations of the name to make it easier to find. Someone may type in Kurt Galbreath, Kurt G., or K. Galbreath but the preferred name is Kurt E. Galbreath. So add each of the variations in this section so the preferred name will come up when any of those are used. 
+* It is a good idea to add different variations of the name to make it easier to find. Someone may type in Kurt Galbreath, Kurt G., or K. Galbreath but the preferred name is Kurt E. Galbreath. So add each of the variations in this section so the preferred name will come up when any of those are used. 
 
 **Agent Status:**
 
@@ -28,10 +28,10 @@ First off, it is important to check if the agent you want to create already exis
 
 **Relationships:**
 
-*This is also used with people as agents. It is useful to connect any students to another person such as Kurt E. Galbreath. 
-For agents that are organizations or groups, this can link them with any other agents. Such as NMU linked to Kurt Galbreath. 
+* This is also used with people as agents. It is useful to connect any students to another person such as Kurt E. Galbreath. 
+* For agents that are organizations or groups, this can link them with any other agents. Such as NMU linked to Kurt Galbreath. 
 
 **Address:**
 
-*This is useful for mainly organizations or groups, especially when sending out loans. Enter in any of the agent’s contact info, e.g., phone number, email, fax and address.
-*Once you have entered all the information about your agent you can click “Save Changes” at the bottom of the screen and it will be saved.
+* This is useful for mainly organizations or groups, especially when sending out loans. Enter in any of the agent’s contact info, e.g., phone number, email, fax and address.
+* Once you have entered all the information about your agent you can click “Save Changes” at the bottom of the screen and it will be saved.
