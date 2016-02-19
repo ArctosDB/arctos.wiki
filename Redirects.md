@@ -1,3 +1,7 @@
+Copied over from http://arctosdb.org/how-to/redirects/
+
+
+
 It is occasionally necessary to do something which changes an Arctos URL, and when doing so it is important to maintain a path to the data. Arctos provides HTTP redirect capability, under which one URL (http://arctos.database.museum/guid/KNWR:Ento:7193, for example) can be automatically redirected to another (http://arctos.database.museum/guid/UAM:Ento:228334). Examples of where this is important include:
 
     Recataloging Specimens.
