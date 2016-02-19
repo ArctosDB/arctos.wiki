@@ -25,44 +25,50 @@ Data Entry Breakdown…
 * **Neat Tip:** Click “Copy2All” next to the field you entered the collector’s name into and Arctos will automatically assign that name to all the required fields on the current data sheet.
 
 **Other IDs**
+* The only time you need to enter anything in this section is when you have preserved embryos taken from a specimen.
+* If that is the case the PARENT’S information goes here. 
 
-The only time you need to enter anything in this section is when you have preserved embryos taken from a specimen.
-If that is the case the PARENT’S information goes here. 
-Identification
-“Scientific Name” allows you to type in all or part of the specimen’s scientific name. Then press the Tab button and a small window will pop up with a list of all scientific names relating to what you typed in. 
-This helps to avoid spelling errors.
-“Nature” is a drop down menu. Most often you will choose “field” if the specimen was caught in the field. 
-“Date” here is referring to the date the specimen was caught. Also known as ‘date of death’.
-Attributes
-“Attributes” is a section where you enter the specimen’s sex, measurements and weight
-“Det.Date” is the date the specimen was prepared, ‘prep date’.
-“Determiner” is the same as the collector’s name. 
-“Attribute” is where you will enter any endoparasites and/or ectoparasites found or not found with the specimen. 
-Note: You will want to select endos and ectos then under “Values” selecting yes or no to show if they were detected or not. 
-“Date” is the same as the “Det.Date” or ‘prep date’ since that is when it was discovered that the specimen did or did not have any parasites. 
-Random Junk
-Type in all remarks made on the data sheet here.
-Specimen/Event
-“Event Determiner” will be the same as the collector.
-“Detr. Date” is the current date. 
-“Specimen/Event Type” will always be “accepted place of collection”.
-“Coll. Src.” Is a drop down menu. Select “wild caught” unless indicated otherwise. 
-“Verification Status” is another drop down menu where “unverified” will already be selected. 
-Collecting Event
-“Verbatim Locality” is the specific locality but even more specific. Just add the state and country it was caught to the end of the specific locality.
-“Verbatim Date” is the date of death.
-“Begin” is the date of death, “End” is the prep date. These two can be the same if it was prepped in the field. 
-Locality
-“Higher Geog” is the county the specimen was collected from.
-“Spec Locality” if not given, is usually the verbatim locality with town and county.
-Coordinates (event and locality)
-“Original lat/long Units” is a drop down menu where you will select “decimal degrees”.
-“Max Error” is usually guestimated to be around 10m unless indicated otherwise. 
-“Datum” will be “World Geodetic System 1984” down near the bottom.
-“Georeference Source” is a section where you can start typing in “global positioning” and a dropdown menu will automatically pop up. From that select “Global Positioning System (Transcription)” 
-“Georeference Protocol” is a dropdown menu where you will select “not recorded”.
-“Dec Lat” is the latitude value in decimal degrees found on the data sheet.
-“Dec Long” is the longitude value in decimal degrees found on the data sheet.
+**Identification**
+* “Scientific Name” allows you to type in all or part of the specimen’s scientific name. Then press the Tab button and a small window will pop up with a list of all scientific names relating to what you typed in. 
+* This helps to avoid spelling errors.
+* “Nature” is a drop down menu. Most often you will choose “field” if the specimen was caught in the field. 
+* “Date” here is referring to the date the specimen was caught. Also known as ‘date of death’.
+
+**Attributes**
+* “Attributes” is a section where you enter the specimen’s sex, measurements and weight
+* “Det.Date” is the date the specimen was prepared, ‘prep date’.
+* “Determiner” is the same as the collector’s name. 
+* “Attribute” is where you will enter any endoparasites and/or ectoparasites found or not found with the specimen. 
+* **Note:** You will want to select endos and ectos then under “Values” selecting yes or no to show if they were detected or not.
+* “Date” is the same as the “Det.Date” or ‘prep date’ since that is when it was discovered that the specimen did or did not have any parasites. 
+
+**Random Junk**
+* Type in all remarks made on the data sheet here.
+
+**Specimen/Event**
+* “Event Determiner” will be the same as the collector.
+* “Detr. Date” is the current date. 
+* “Specimen/Event Type” will always be “accepted place of collection”.
+* “Coll. Src.” Is a drop down menu. Select “wild caught” unless indicated otherwise. 
+* “Verification Status” is another drop down menu where “unverified” will already be selected. 
+
+**Collecting Event**
+* “Verbatim Locality” is the specific locality but even more specific. Just add the state and country it was caught to the end of the specific locality.
+* “Verbatim Date” is the date of death.
+* “Begin” is the date of death, “End” is the prep date. These two can be the same if it was prepped in the field. 
+
+**Locality**
+* “Higher Geog” is the county the specimen was collected from.
+* “Spec Locality” if not given, is usually the verbatim locality with town and county.
+
+**Coordinates (event and locality)**
+* “Original lat/long Units” is a drop down menu where you will select “decimal degrees”.
+* “Max Error” is usually guestimated to be around 10m unless indicated otherwise. 
+* “Datum” will be “World Geodetic System 1984” down near the bottom.
+* “Georeference Source” is a section where you can start typing in “global positioning” and a dropdown menu will automatically pop up. From that select “Global Positioning System (Transcription)” 
+* “Georeference Protocol” is a dropdown menu where you will select “not recorded”.
+* “Dec Lat” is the latitude value in decimal degrees found on the data sheet.
+* “Dec Long” is the longitude value in decimal degrees found on the data sheet.
 
 Note:
 If the verbatim locality is vague, you may need to go digging for lat / long coordinates and district. 
