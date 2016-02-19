@@ -1,4 +1,4 @@
-## Welcome to the Arctos wiki!
+## ¡Welcome to the Arctos wiki!
 
 ### [Issues](https://github.com/ArctosDB/arctos/wiki/Issues:-How-To)
 
