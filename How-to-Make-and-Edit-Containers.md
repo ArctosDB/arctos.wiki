@@ -1,0 +1,89 @@
+Making one individual container:
+To make a container, barcodes must be uploaded FIRST. If that has not been done yet, see “Making a Container Series”
+Manage Data > Object Tracking > Find Container
+•	Search for the barcode you wish to use on the box, freezer, room, etc. in the second field titled “Barcode (comma-list OK). 
+•	Click “Search” at the bottom of the page.
+•	The barcode should pop up in the right side of the page under the file “The Universe”.
+•	Check the box next to your barcode and another box will pop up on the right titled “Container Details”
+•	Click “Edit this Container (new window)” and a new window will come up.
+“Edit Container” Page
+•	“Label” 
+o	This is what you wish to call the container. Ie; Pos.5 Tray 1 – Rack A, W-2, Shelf 3, Tray 2, etc…. This will be shown when a specimen or other container is searched for in “Find Container”. 
+•	“Container Type”
+o	 Choose an appropriate container type from the drop down list. 
+•	Note that anything with “label” in it will not work. A “label” is not a container. 
+•	“# Positions”
+o	ONLY FOR FROZEN TISSUE BOXES! Do not use this if you are creating a rack, tray, shelf, freezer, or anything else that will be a parent container of other containers.
+•	This is only used for boxes with slots for frozen tissue, embryos, or parasites.
+•	“Description” 
+o	Add a description of what the container is. Ie; something that has the Label “Pos.1 Tray 2 – Rack A” would have the description “First position from the front of Tray 1 - Rack A.” The label “Shelf 3” would have the description “Third shelf from the top of  ……. Freezer”. Or what have you. 
+•	“Remarks” 
+o	Add any additional information here. Ie; the label “Pre-PCR Freezer” could have the remark “Pre-PCR freezer that holds DNA extracts, reagents, and temporarily holds specimen tissues.” Or what have you.
+•	“Move to Barcode” – IMPORTANT – 
+o	Put the barcode of the parent container here. 
+o	All containers must be put into other containers. Northern Michigan University is the main parent container to all collections within our university. 
+o	You must have an appropriate place to put your container. Otherwise it will not be connected with our institution which will make it difficult to search for. 
+o	To find an appropriate place for your container, do the following: 
+•	Physically look for an available position and note the parent container. 
+•	In Arctos, search for the parent container in “Find Container” by entering its label and container type. (Make sure you are choosing the one that belongs to NMU by looking at the institution acronym on the edit page). 
+•	Copy the barcode of the parent container into the “move to barcode” field in your new container’s edit page. 
+•	When you are finished click “Update” near the bottom of the page. 
+
+•	Example: You are making a new freezer box. You know it will be placed in the large freezer in Room 2212 on the top shelf, rack A, tray 1 – rack A, and in the last position on that tray.
+o	In Arctos: Manage Data > Object Tracking > Find Container
+o	Enter “Pos.5 Tray 1 – Rack A” into “Label” and select “range” in the “Container Type” drop down menu. 
+o	Click “search” and the container should pop up with the list of all parent containers. 
+o	Click on the box next to “Pos.5 Tray 1 – Rack A” and the container details will pop up on the right hand side. 
+•	The barcode for this container will be in this box. Keep the window open so you can easily access the barcode.
+o	To create your new box follow the steps in “Making one individual container”
+o	Copy and paste the barcode for “Pos. 5 Tray 1 – Rack A” into the field titled “Move to barcode”. 
+o	Click “Update” at the bottom of the page.
+o	Congrats! You have just made a freezer box that can be found in the large freezer in Room 2212 on the top shelf in rack A, tray 1- rack A, and in the last position on that tray.
+
+Finding and Editing an Individual Container:
+Manage Data > Object Tracking > Find Container 
+1.	Enter the container’s barcode in the “Barcode (comma-list OK) field on the left of the page. 
+•	“comma-list OK” means you can enter a list of barcodes ONLY separated by commas and they will all show up at once! Ie; NMU10093,NMU10094,NMU10094…. Etc. 
+You should not need to enter any other information.
+2.	Click “Search” down at the bottom of the screen. 
+A list of successional folders should appear that begins with “The Universe”. 
+3.	Click on the empty box next to the container you wish to edit.
+“Container Details” should pop up on the right half of the page. 
+It should list the Container Type, Label, Description, Barcode, and Install Date. 
+•	This is a good way to double check that the information is correct. 
+4.	Click “Edit this container (new window)”
+A new window should pop up which will allow you to edit any information regarding this container. 
+•	This is also where you can Delete a Container.
+5.	Once you have finished editing, click the pink “Update” button just above the “Checked By” field. 
+All finished! You can exit out of this window and look at the new changes by going back to the “Find Container” page and clicking on the “Search” button again to refresh the page without having to re-enter the barcode. 
+
+Making a Container Series:
+This will allow you to upload barcodes into Arctos. Barcodes will later have to be edited in “Container Edit” before use. 
+Manage Data > Object Tracking > Create Container Series 
+1.	Create a CSV (comma delimited) file or recycle an old one and make fields that match the ones seen on the web page.
+•	“Container Type”- Choose a container type that sufficiently represents the container. 
+o	(if you are unsure of what to put, use “specimen label” and change it later when needed)
+•	“Label” – This will be the same as “Barcode”. 
+•	“Barcode”- Choose a set of barcodes to use. Be sure to include their correct prefix. Usually this is already on the barcode itself, ie; “A0” or “NMU”.
+•	“Institution Acronym”- NMU.
+•	For creating a series for specimens/ specimen parts: Specimens and their parts are not containers and therefore are not on this list. Instead choose the most accurate container. For instance, “vial” should be selected for specimens in vials, “specimen label” should be selected for skins with only an attached tag, and so on. 
+2.	Click “Create Series” and it should navigate to a confirmation page that tells you the containers have been successfully uploaded. 
+
+Bulk Editing Containers:
+This is used to convert barcodes into containers. Converting barcodes into containers allows you to assign them to specimen parts or convert them into boxes, shelves, racks, ect…
+Manage Data > Object Tracking > Bulk Edit Container 
+1.	Create a CSV (comma delimited) document with the correct headings. 
+•	Headings are listed in bulletins but can also be found by clicking the blue “view template” words above the bulletin list. 
+2.	Open the file and fill in as follows:
+•	BARCODE: The barcode series you are working with.
+•	LABEL: For specimens, this is the same as the barcode. For actual containers, this is the name of the container it will be. Ie; shelf 1, rack A, tray 1 – rack B, etc.
+•	OLD_CONTAINER_TYPE: The type of container it was given when the barcodes were first uploaded. Usually “specimen label” but if this does not work or you are unsure, you can always double check by going to “Find Container” and searching for the barcode. It will say the container type next to the barcode. For example “NMU10800 (specimen label)”.
+•	CONTAINER_TYPE: The new type of container you want. If you are unsure of what to use, on the “Bulk Edit Container” page there is a link next to CONTAINER_TYPE that shows a list of what is accepted. Choose the best one that best fits what container you are making.
+o	REMEMBER: Labels are not containers. This is why it must be changed. 
+•	DESCRIPTION: This is mainly used for larger containers and not specimen parts. For example; Tray 1 – Rack A would have a description of “First tray in Rack A”.
+BEFORE UPLOADING…. You must save (once), close the file (it will ask you to save again, don’t, it will make a new copy), and re-open it in notepad or some other text reader on your computer. Delete the return stroke at the end of the text and save the file. 
+NOW you can upload the file.
+3.	You will be brought to a page that says “Validation complete” along with the information you just uploaded. It will ask you to check through all the data first before finalizing which is a good idea. Mistakes are no fun to fix.
+4.	To finalize the upload click “click here to finalize the upload” highlighted in blue at the top of the page. 
+Spiffy, all done. 
+
