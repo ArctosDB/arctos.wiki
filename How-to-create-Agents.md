@@ -1,4 +1,5 @@
-Making a New Agent:
+**Making a New Agent:**
+
 Manage Data > Agents 
 First off, it is important to check if the agent you want to create already exists. Do this by typing in the last name in the “Any part of any name” box and clicking “Search”. If there are no current agents that use that name, you are good to go. 
 To create an agent, click “Create Agent” in the blue box. 
