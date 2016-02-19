@@ -1,24 +1,21 @@
-**This guide will walk you through the procedure of how to enter specimens while in the field.**
+**This guide will walk you through the procedure of setting up a spreadsheet to enter specimens while in the field.**
 **Be sure you are familiar with Arctos and how to enter specimens BEFORE attempting to do this in the field.**
 
 Before going into the field, you need to prepare a **bulkload** spreadsheet for bulkloading specimens. Fill in all the information you need other than what is collected in the field. This will save on time. 
 
 The following is what should be filled out before going into the field. (in order of top to bottom, not left to right).
-* **COLLECTION_OBJECT_ID** 1 -- ~200 should just about cover the total catch.	
+* **COLLECTION_OBJECT_ID** 1 up to the maximum you expect to collect.	
 * **DATUM** World Geodetic System 1984
 * **ENTEREDBY** “your name”
 * **GEOREFERENCE_SOURCE** global positioning system (transcription)
-OTHER_ID_NUM_TYPE_5	Assuming there is a gps id. (ie; R254 or Bk023)	MAX_ERROR_DISTANCE
-	Usually 10 m 
-Here just put 10
-ACCN
-	The accession number it will be in.	MAX_ERROR_UNITS
-	m
-NATURE_OF_ID
-	field	GEOREFERENCE_PROTOCOL
-	not recorded
-ID_MADE_BY_AGENT
-	Kurt E. Galbreath	EVENT_ASSIGNED_BY_AGENT
+* **OTHER_ID_NUM_TYPE_5** A gps id if you have one
+* **MAX_ERROR_DISTANCE** Usually ~10 m, here just put 10
+* **ACCN** The accession number it will be in.
+* **MAX_ERROR_UNITS** m
+* **NATURE_OF_ID** field
+* **GEOREFERENCE_PROTOCOL** not recorded
+* **ID_MADE_BY_AGENT** agent's name of primary expert on trip
+* **EVENT_ASSIGNED_BY_AGENT**
 	Kurt E. Galbreath
 MADE_DATE
 	Date of trip.	EVENT_ASSIGNED_DATE
