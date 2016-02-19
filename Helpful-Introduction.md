@@ -10,7 +10,7 @@ http://arctos.database.museum/
 
 From this site you can search for museum specimens by species, locality, date, collector, and other search criteria.  Many of the records have additional information associated with them, such as parasites collected from the specimen, measurements of the specimen, geographic latitude and longitude and specimen images.  Below is a screen capture of the search page of Arctos.
 
-[]!(https://arctos/tutorial_images/SG1.png)
+![](https://arctos/tutorial_images/SG1.png)
 
 After you familiarize yourself with Arctos, you can change and refine your search by clicking the “Show More Options” in the top right corner of each webpage.  For example, you can search only one of the collections for specimens of one species, collected by a certain person in a certain time frame, from a particular state.  For now, follow the steps below just to see how Arctos works.
 
