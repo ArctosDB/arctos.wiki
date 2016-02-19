@@ -1,0 +1,14 @@
+This is the method most commonly used for large accessions when a spreadsheet from the collector or curator is supplied. These spreadsheets will often contain the latitude, longitude, and max error, so this can be a huge timesaver. Even though this saves you the trouble of having to georeference the locality, it never hurts to double-check that the supplied information is correct.
+* From the specimen page, click the link labeled “Locality”. Most of the relevant changes we will be concerned with can be accessed from this link.
+* Clicking that button opens up a new screen on the same page. For now, we will focus on the right side.
+
+Make a note of all the information displayed above. In addition to ensuring you are	working on the right entry, it also provides you with a general overview of the data you may have to correct. Clicking [Edit Locality] will allow us make these changes.
+* An obnoxious red box will greet you each time you open the link. If the Verification Status in the red box is “unverified”, you can freely make changes to the other fields. If any of the other options are displayed, you will have to set the status as “unverified” before you can proceed. This is easily done by selecting “unverified” on the first drop-down menu then clicking the blue button at the bottom of the box.
+* Once you are able to make edits to the locality, scroll down to find these fields.
+* This is the core of our locality information and a sight you will quickly get used to seeing.
+ * You can enter in the correct coordinates in the Decimal Latitude and Decimal Longitude fields. A handy calculator is provided under those fields if the coordinates were supplied in degrees minutes seconds.
+ * Enter the corrected Max Error in the appropriate field. Make sure to select the right units in the drop down menu to the right.
+ * Select the Datum, Georeference Source, and Georeference Protocol.
+* Hit the light orange “Save” button when all the necessary edits have been made. The page will refresh and finalize all the changes you have made.
+* Although you are done editing the locality itself, there are still a few more steps to go through. Scroll down again to find the table titled “Events using this Locality”. The events tied to the locality have not yet had the information updated, but it is easily accomplished by clicking on the blue button labelled “Update all events to use locality coordinates”. Doing so will open a new page. Clicking on the tan button will apply the new coordinates to the events and bring you back to the Edit Locality page.
+* The last step is to return to the obnoxious red box and update the verification status to checked by curator. Once that is done, you have successfully updated the locality information for all the specimens associated with it.
