@@ -1,12 +1,11 @@
-In the Field	
-This guide will walk you through the procedure of how to enter specimens while in the field. 
-Be sure you are familiar with Arctos and how to enter specimens BEFORE attempting to do this in the field. 
+**This guide will walk you through the procedure of how to enter specimens while in the field.**
+**Be sure you are familiar with Arctos and how to enter specimens BEFORE attempting to do this in the field.**
 
-Before going into the field, you need to prepare a bulkload spreadsheet for bulkloading specimens. Fill in all the information you need other than what is collected in the field. This will save on time. 
+Before going into the field, you need to prepare a **bulkload** spreadsheet for bulkloading specimens. Fill in all the information you need other than what is collected in the field. This will save on time. 
+
 The following is what should be filled out before going into the field. (in order of top to bottom, not left to right).
-COLLECTION_OBJECT_ID
-	1 -- ~200 should just about cover the total catch.	DATUM
-	World Geodetic System 1984
+* <u/COLLECTION_OBJECT_ID> 1 -- ~200 should just about cover the total catch.	
+* <u/DATUM> World Geodetic System 1984
 ENTEREDBY
 	“your name”	GEOREFERENCE_SOURCE
 	global positioning system (transcription)
