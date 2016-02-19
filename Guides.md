@@ -22,3 +22,5 @@
 
 [**How to Prepare a Loan**](https://github.com/ArctosDB/arctos/wiki/How-to-prepare-a-loan)
 
+[**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
+
