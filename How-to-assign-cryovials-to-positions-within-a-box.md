@@ -9,7 +9,7 @@ For efficiency, every vial, cryovial, envelope or box must have its own unique b
 * The software will then automatically create the same number of positions indicated in its description in grid format. For example, if user indicated the presence of 81 positions, the software generate 81 positions for their slots.  
 * At this point, the user can start to scan the barcodes into the slots. 
 * The user may need to highlight the target slot by clicking the "Tab" or positioning the cursor in it.   
-* The user should be mindful that the right barcode is put in the desired spot. This is necessary because the scanner sometimes, scans adjacent barcodes.    
+* The user should be mindful that the right barcode is put in the desired spot. This is necessary because the scanner sometimes scans adjacent barcodes.    
 * To prevent this problem, the user can use a piece of paper with a barcode sized hole in it to block all neighboring barcodes but the one the user intends to scan.   
 * Once scanned, the user will identify two of the barcodes in that slot. One is the barcode and the other is the label, which is the same as the barcode.   
 
