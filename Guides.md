@@ -27,6 +27,6 @@
 
 [**How to Make and Edit Containers**](https://github.com/ArctosDB/arctos/wiki/How-to-Make-and-Edit-Containers)
 
-[**Hot to Manually Correct Latitude, Longitude, and Max Error of a Locality either Manually or using GeoLocate**](https://github.com/ArctosDB/arctos/wiki/How-to-Correct-Latitude,-Longitude,-and-Max-Error-of-a-Locality-either-Manually-or-using-GeoLocate)
+[**How to Manually Correct Latitude, Longitude, and Max Error of a Locality either Manually or using GeoLocate**](https://github.com/ArctosDB/arctos/wiki/How-to-Correct-Latitude,-Longitude,-and-Max-Error-of-a-Locality-either-Manually-or-using-GeoLocate)
 
 [**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
