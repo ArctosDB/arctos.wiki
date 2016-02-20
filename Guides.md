@@ -41,4 +41,6 @@
 
 [**How to Merge Duplicate Localities**](https://github.com/ArctosDB/arctos/wiki/How-to-Merge-Duplicate-Localities)
 
+[**How to Reassign Specimens to Another Locality**](https://github.com/ArctosDB/arctos/wiki/How-to-Reassign-Specimens-to-Another-Locality)
+
 [**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
