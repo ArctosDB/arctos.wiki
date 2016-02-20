@@ -1,5 +1,5 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
-### Below you can find links to guides for a variety of tasks in Arctos.
+### Here are links to guides for a variety of tasks in Arctos:
 
 [**Helpful Introduction**](https://github.com/ArctosDB/arctos/wiki/Helpful-Introduction)
 
