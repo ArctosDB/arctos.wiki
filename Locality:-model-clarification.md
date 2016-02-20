@@ -16,6 +16,6 @@ Guidelines for choosing Specimen Event Determiner:
 
 * Collector provided descriptive data? Collector should be specimen_event.assigned_by.
 * Collector somehow came up with coordinates? Collector should be specimen_event.assigned_by.
-* Student somehow came up with better/original/different coordinates? Student should be specimen_event.assigned_by.
-* Curator tightened up the error? Curator should be specimen_event.assigned_by.
+* Student somehow came up with better/original/different coordinates? A new event should be created and student should be specimen_event.assigned_by.
+* Curator tightened up the error? A new event should be created and curator should be specimen_event.assigned_by.
 
