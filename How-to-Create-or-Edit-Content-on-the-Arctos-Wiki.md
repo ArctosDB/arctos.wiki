@@ -1,6 +1,6 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
-# How to Add Content to the Arctos Wiki
+#Add Content to the Arctos Wiki
 
 ## I. Edit or Create Text:
 1. Login to GitHub. 
