@@ -13,6 +13,4 @@
 
 [**How to Manually Barcode a Single Part**](https://github.com/ArctosDB/arctos/wiki/How to manually barcode a single part)
 
-[**How to Reassign Specimens to Another Locality**](https://github.com/ArctosDB/arctos/wiki/How-to-Reassign-Specimens-to-Another-Locality)
-
 [**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
