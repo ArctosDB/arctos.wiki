@@ -8,7 +8,8 @@
 * Go to Edit. 
 * Please add the Arctos header to all new Wiki Pages. 
 * Using text box, create or edit as needed. You will need to use icon edit tools and headers (h1,h2 etc) at top of text box, and html editing tools. Click on the help (question mark) icon to get some suggestions for doing headers, lists etc.
-* Save.
+* Formatting: Start all titles with "How to .." to distinguish tutorials from other Arctos documentation. Add link to "Guides" page (alphabeticall) and to sidebar: both places.
+*Save.
 
 ## II. Add Images:
 First, give the image a URL: 
