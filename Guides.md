@@ -9,13 +9,13 @@
 
 [**How to Bulkload Specimen Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Specimen-Data)
 
-[**How to Edit Coordinates and Max Error of a Locality either Manually or using GeoLocate**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-Coordinates-and-Max-Error-of-a-Locality-Manually-or-using-GeoLocate)
-
 [**How to Create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
 
 [**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-create,-edit,-and-find-loans)
 
 [**How to Edit Catalog Numbers or Barcodes for Individual Specimens**](https://github.com/ArctosDB/arctos/wiki/How to Edit Catalog Numbers or Barcodes for Individual Specimens)
+
+[**How to Edit Coordinates and Max Error of a Locality either Manually or using GeoLocate**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-Coordinates-and-Max-Error-of-a-Locality-Manually-or-using-GeoLocate)
 
 [**How to Edit Coordinates for One Specimen**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-Coordinates-for-One-Specimen)
 
