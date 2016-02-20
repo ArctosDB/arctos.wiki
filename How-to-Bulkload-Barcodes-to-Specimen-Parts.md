@@ -1,4 +1,4 @@
-This describes how to bulkload barcodes to specimen parts. Note that the barcodes you wish to assign must first be made into containers BEFORE you assign them to specimen parts. (See the “Making Containers” page in How To Arctos). 
+This page describes how to bulkload barcodes to specimen parts. Note that the barcodes you wish to assign must first be made into containers BEFORE you assign them to specimen parts. (See the “Making Containers” page in How To Arctos). 
 
 To begin, use the Arctos drop-down menus to select Enter Data > Batch Tools > Parts >> Containers
 
@@ -26,16 +26,11 @@ Select "Choose File" to browse to the file that you just edited.  Click the "Upl
 
 If the upload was not successful, you will need to troubleshoot the problem. Search for the specimens that you are working with in Arctos and check for the following:
 
-* Make sure all specimens in your bulkload file exist. If any are not recorded in the database, delete those specimens from the file and re-upload it. (It is a good idea to keep a record of specimens that are not entered in to Arctos).    
-* Check to see what the specimen is categorized as. For example, one may think it is a “skin” while it is categorized as “study skin” or “flat skin”.    
-* The container type might need to be changed. You can only use a container type category that exists within Arctos such as vial, tag, cryovial, etc.
-* Re-upload the file, this time it should go through.    
-   
-How to Barcode One Individual Part:
-* Begin on the search page and search for the specimen.   
-* Once Arctos finds the specimen, click on it to go to its data page.   
-* Click “Edit” in its parts section. (small blue “Edit” in upper right hand corner of box).   
-* Go to the specimen’s part you will be assigning the barcode to and either type or scan the barcode into the field that says “Add to barcode”.   
-* Be sure the barcode you are using is in the correct format (i.e. not  listed as a “specimen label” but rather as a vial, tag, box, etc).   
-* Click “Save” at the bottom of the screen.
-* You may now exit the editing pop up or exit out of the whole screen. 
+  * Make sure all specimens in your bulkload file exist. If any are not recorded in the database, delete those specimens from the file and re-upload it. (It is a good idea to keep a record of specimens that are not entered in to Arctos, as you may want to figure out why they are not in the database.)   
+
+  * Check to see that you have assigned the correct Part_Name to the specimen. For example, rather than “skin”, it might have been categorized in the database as “study skin” or “flat skin”.    
+
+  * The container type might need to be changed to conform with existing types defined in Arctos. You can only use a container type category that exists within Arctos such as vial, tag, cryovial, etc.
+
+Once you have corrected any errors, attempt to re-upload the file. 
+
