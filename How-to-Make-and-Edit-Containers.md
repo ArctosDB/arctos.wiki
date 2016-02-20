@@ -34,33 +34,33 @@ To make an individual container, barcodes must be uploaded FIRST. If that has no
 
       * When you are finished click “Update” near the bottom of the page. 
 
-      * Example: You are making a new freezer box. You know it will be placed in the large freezer in Room 2212 on the top shelf, rack A, tray 1 – rack A, and in the last position on that tray.
 
-o	In Arctos: Manage Data > Object Tracking > Find Container
+**Here is an example:** You are making a new freezer box. You know it will be placed in the -80 freezer in Room 2212 on the top shelf, rack A, tray 1, and in the last position on that tray.
 
-o	Enter “Pos.5 Tray 1 – Rack A” into “Label” and select “range” in the “Container Type” drop down menu. 
+* In Arctos: Manage Data > Object Tracking > Find Container
 
-o	Click “search” and the container should pop up with the list of all parent containers. 
+* Enter “Pos.5 Tray 1 – Rack A” into “Label”. You can also include just a portion of the label name with % as a wildcard value.  For example, "%Rack%" will retrieve all labels that include the word "Rack".
 
-o	Click on the box next to “Pos.5 Tray 1 – Rack A” and the container details will pop up on the right hand side. 
+* Click “search” and the container should pop up with its complete list of all parent containers. 
 
-•	The barcode for this container will be in this box. Keep the window open so you can easily access the barcode.
+* Click on the checkbox next to the container that is of interest and the container details will pop up on the righthand side of the window. The barcode for this container will be in the Container Details box. Keep the window open so you can easily access the barcode.
 
-o	To create your new box follow the steps in “Making one individual container”
+* To create your new tissue box, follow the steps in “Making one individual container”
 
-o	Copy and paste the barcode for “Pos. 5 Tray 1 – Rack A” into the field titled “Move to barcode”. 
+   * During this process, copy and paste the barcode for “Pos. 5 Tray 1 – Rack A” into the field titled “Move to barcode”. 
 
-o	Click “Update” at the bottom of the page.
+* Click “Update” at the bottom of the page.
 
-o	Congratulations! You have just made a freezer box that can be found in the large freezer in Room 2212 on the top shelf in rack A, tray 1- rack A, and in the last position on that tray.
+Congratulations! You have just made a freezer box that can be found in the large freezer in Room 2212 on the top shelf in rack A, tray 1, and in the last position on that tray.
 
-Finding and Editing an Individual Container:
 
-Manage Data > Object Tracking > Find Container 
+### Finding and Editing an Individual Container:
 
-1.	Enter the container’s barcode in the “Barcode (comma-list OK) field on the left of the page. 
+Use the Arctos dropdown menus to select Manage Data > Object Tracking > Find Container 
 
-•	“comma-list OK” means you can enter a list of barcodes ONLY separated by commas and they will all show up at once! Ie; NMU10093,NMU10094,NMU10094…. Etc. 
+* Enter the container’s barcode in the “Barcode (comma-list OK) field on the left of the page. 
+
+* “comma-list OK” means you can enter a list of barcodes ONLY separated by commas and they will all show up at once! Ie; NMU10093,NMU10094,NMU10094…. Etc. 
 
 You should not need to enter any other information.
 
