@@ -220,4 +220,4 @@ At the bulkloading page, just above where you will click to choose your file to 
 * You will be brought to a new page that says, “Your records have been checked and are now in the table bulkloader and flagged as loaded=’BULKOADED RECORD’. A data administrator can un-flag and load them.” After that it will say in blue “please delete from the staging table”, click that then click “yep, delete away” and you are all set.
 * Your data should now be in your institution’s (?) bulkloader awaiting approval.
 
-#####**DELETE YOUR DATA FROM THE STAGING TABLE**
+##### **DELETE YOUR DATA FROM THE STAGING TABLE**
