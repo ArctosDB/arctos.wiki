@@ -13,8 +13,6 @@
 
 [**How to Install Tissue Cryovials Into a Freezer Box**](https://github.com/ArctosDB/arctos/wiki/How-to-Install-Tissue-Cryovials-Into-a-Freezer-Box)
 
-[**How to Invite an Operator**](https://github.com/ArctosDB/arctos/wiki/How-to-invite-an-Operator)
-
 [**How to Make and Edit Containers**](https://github.com/ArctosDB/arctos/wiki/How-to-Make-and-Edit-Containers)
 
 [**How to Manually Barcode a Single Part**](https://github.com/ArctosDB/arctos/wiki/How to manually barcode a single part)
