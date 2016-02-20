@@ -1,4 +1,4 @@
-**1. Searching for Specimens**
+### **1. Searching for Specimens**
 
 The key to getting the most out of Arctos is learning to search effectively. More often than not, a task will specify a specimen by MVZ number, or a group of specimens by their Accession. In these cases, your search will consist of only one step. Occasionally, however, you will be asked to find a list of specimens without using these numbers. Fortunately, Arctos’ powerful search feature will help you get there.
 * The homepage of Arctos is also its search feature. That is your signal that you will be seeing this page a lot, so you will very quickly grow familiar with it.
@@ -14,7 +14,7 @@ The key to getting the most out of Arctos is learning to search effectively. Mor
   * Although this section provides so many fields, take heart in the fact that you will not have to fill them all out. The fields you will likely use most often is “Any Geographic Element”, which performs a broad search incorporating the other fields in this section. If for any reason, you need to be more specific, you can search in the appropriate category.
   * Occasionally, you may be asked to survey some of the entries on Arctos to figure out how many records have been georeferenced or how precise the georeferences are. For these tasks, there are two relevant fields near the bottom of the section. The drop-down menu for “Georeferenced?” has just two options: “Is Georeferenced” and “Not Georeferenced”. To evaluate how precise existing georeferences are, you can use the fields for “Coordinate Precision”.
 
-**2. Customizing Results of a Search**
+### **2. Customizing Results of a Search**
 
 The default Specimens Result page provides a pretty comprehensive overview of each specimen and its relevant locality information. The most important fields you will pay the most attention to are GUID, Identification, Specific Locality, Dec. Lat., Dec. Long., and Max Error. Even though these are already present on the page, different tasks may require you to modify your results out of convenience or necessity.
 * The modification to your results that you will probably perform most frequently is reordering the specimens to group similar entries together. By default, these specimens are initially sorted by GUID. There is usually some rhyme or reason to how they are assigned, but it may still make more sense to sort them in another order.
@@ -28,7 +28,7 @@ The default Specimens Result page provides a pretty comprehensive overview of ea
 * One other way to customize your results is to remove specimens from your search that do not require attention or edits. In order to do this, return to the “Add/Remove Data Fields” window and look for the “Row-Removal Option” in the top left corner. Set this option to “Yes” then click “Close and Refresh” in the top right corner. Doing so will add a new column on the left side of your specimen results.
  * All that is left to do is check the boxes for the specimens you want to remove. Once you have made your selection, click the glaring red “Remove Checked Rows” button above the specimen results to refresh the page.
 
-**3. Saving Searches**
+### **3. Saving Searches**
 
 Occasionally, you will be assigned a task that you may not be able to complete in one session. If the search parameters are simple, it would be easy to execute the search the next time and resume working. If you have modified the results or wish to share your search with someone, it would be helpful to save your search.
 * On the search results page, the “Save Search” button can be found in the center of the screen above the list of specimens.
