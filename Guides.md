@@ -9,7 +9,7 @@
 
 [**How to Bulkload Specimen Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Specimen-Data)
 
-[**How to Correct Latitude, Longitude, and Max Error of a Locality either Manually or using GeoLocate**](https://github.com/ArctosDB/arctos/wiki/How-to-Correct-Latitude,-Longitude,-and-Max-Error-of-a-Locality-either-Manually-or-using-GeoLocate)
+[**How to Edit Coordinates and Max Error of a Locality either Manually or using GeoLocate**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-Coordinates-and-Max-Error-of-a-Locality-Manually-or-using-GeoLocate)
 
 [**How to Create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
 
