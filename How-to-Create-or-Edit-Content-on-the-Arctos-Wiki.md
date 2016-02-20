@@ -26,7 +26,7 @@ Note: if you start an entry, and need to add an image, make sure you save your t
 
 ## III. Add Videos:
 
-Create a YouTube Video using Arctos login: arctos.database@gmail.com
-Email Dusty for password
-Add link to Wiki
+Create a YouTube Video using Arctos login: arctos.database@gmail.com. 
+Email Dusty for password.
+Add link to Wiki.
 
