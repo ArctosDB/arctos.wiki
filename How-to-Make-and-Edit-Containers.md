@@ -1,4 +1,31 @@
-To make an individual container, barcodes must be uploaded FIRST. If that has not been done yet, see “Making a Container Series”
+**To create containers, barcodes must be uploaded FIRST.  In this proces you will associate the barcodes with a temporary container type. This is accomplished as described in “Making a Container Series” below. Once the barcodes have been uploaded into Arctos in this way, the containers that they represent can be edited as described **
+
+### Making a Container Series
+
+This will allow you to upload barcodes into Arctos. Barcodes will later have to be edited in “Container Edit” before use. 
+
+Manage Data > Object Tracking > Create Container Series 
+
+1.	Create a CSV (comma delimited) file or recycle an old one and make fields that match the ones seen on the web page.
+
+•	“Container Type”- Choose a container type that sufficiently represents the container. 
+
+o	(if you are unsure of what to put, use “specimen label” and change it later when needed)
+
+•	“Label” – This will be the same as “Barcode”. 
+
+•	“Barcode”- Choose a set of barcodes to use. Be sure to include their correct prefix. Usually this is already on the barcode itself, ie; “A0” or “NMU”.
+
+•	“Institution Acronym”- NMU.
+
+•	For creating a series for specimens/ specimen parts: Specimens and their parts are not containers and therefore are not on this list. Instead choose the most accurate container. For instance, “vial” should be selected for specimens in vials, “specimen label” should be selected for skins with only an attached tag, and so on. 
+
+2.	Click “Create Series” and it should navigate to a confirmation page that tells you the containers have been successfully uploaded. 
+
+
+***
+
+### Editing an Individual Container
 
 **From the Arctos drop-down menus select Manage Data > Object Tracking > Find Container**
 
@@ -54,55 +81,7 @@ To make an individual container, barcodes must be uploaded FIRST. If that has no
 
 Congratulations! You have just made a freezer box that can be found in the large freezer in Room 2212 on the top shelf in rack A, tray 1, and in the last position on that tray.
 
-
-
-### Finding and Editing an Individual Container:
-
-**Use the Arctos dropdown menus to select Manage Data > Object Tracking > Find Container** 
-
-* Enter the container’s barcode in the “Barcode (comma-list OK)" field on the left of the page. 
-
-   * “comma-list OK” means that you can enter a list of barcodes ONLY separated by commas (no spaces) and they will all show up at once. E.g., NMU10093,NMU10094,NMU10094…. 
-
-   * You should not need to enter any other information.
-
-* Click the “Search” buton at the bottom of the screen and a list of successional folders should appear, beginning with “The Universe”. 
-
-* Click on the empty box next to the container you wish to edit. “Container Details” should pop up on the right half of the page, listing the Container Type, Label, Description, Barcode, and Install Date. 
-
-   * This is a good opportunity to double-check that the information is correct. 
-
-* Click “Edit this container (new window)”. A new window should pop up which will allow you to edit any information regarding this container. 
-
-   * This is also where you can Delete a Container if necessary.
-
-* Once you have finished editing, click the pink “Update” button just above the “Checked By” field. 
-
-All finished! You can exit this window and look at the new changes by going back to the “Find Container” page and clicking on the “Search” button again to refresh the page without having to re-enter the barcode. 
-
-
-
-### Making a Container Series:
-
-This will allow you to upload barcodes into Arctos. Barcodes will later have to be edited in “Container Edit” before use. 
-
-Manage Data > Object Tracking > Create Container Series 
-
-1.	Create a CSV (comma delimited) file or recycle an old one and make fields that match the ones seen on the web page.
-
-•	“Container Type”- Choose a container type that sufficiently represents the container. 
-
-o	(if you are unsure of what to put, use “specimen label” and change it later when needed)
-
-•	“Label” – This will be the same as “Barcode”. 
-
-•	“Barcode”- Choose a set of barcodes to use. Be sure to include their correct prefix. Usually this is already on the barcode itself, ie; “A0” or “NMU”.
-
-•	“Institution Acronym”- NMU.
-
-•	For creating a series for specimens/ specimen parts: Specimens and their parts are not containers and therefore are not on this list. Instead choose the most accurate container. For instance, “vial” should be selected for specimens in vials, “specimen label” should be selected for skins with only an attached tag, and so on. 
-
-2.	Click “Create Series” and it should navigate to a confirmation page that tells you the containers have been successfully uploaded. 
+***
 
 Bulk Editing Containers:
 
@@ -135,3 +114,31 @@ NOW you can upload the file.
 
 4.	To finalize the upload click “click here to finalize the upload” highlighted in blue at the top of the page. 
 Spiffy, all done. 
+***
+
+### Finding and Editing an Individual Container:
+
+**Use the Arctos dropdown menus to select Manage Data > Object Tracking > Find Container** 
+
+* Enter the container’s barcode in the “Barcode (comma-list OK)" field on the left of the page. 
+
+   * “comma-list OK” means that you can enter a list of barcodes ONLY separated by commas (no spaces) and they will all show up at once. E.g., NMU10093,NMU10094,NMU10094…. 
+
+   * You should not need to enter any other information.
+
+* Click the “Search” buton at the bottom of the screen and a list of successional folders should appear, beginning with “The Universe”. 
+
+* Click on the empty box next to the container you wish to edit. “Container Details” should pop up on the right half of the page, listing the Container Type, Label, Description, Barcode, and Install Date. 
+
+   * This is a good opportunity to double-check that the information is correct. 
+
+* Click “Edit this container (new window)”. A new window should pop up which will allow you to edit any information regarding this container. 
+
+   * This is also where you can Delete a Container if necessary.
+
+* Once you have finished editing, click the pink “Update” button just above the “Checked By” field. 
+
+All finished! You can exit this window and look at the new changes by going back to the “Find Container” page and clicking on the “Search” button again to refresh the page without having to re-enter the barcode. 
+
+
+***
