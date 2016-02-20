@@ -7,6 +7,8 @@
 
 [**How to Bulkload Specimen Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Specimen-Data)
 
+[**How to Create a New Collecting Event, Mainly for Media**](https://github.com/ArctosDB/arctos/wiki/How-to-Create-a-New-Collecting-Event,-Mainly-for-Media)
+
 [**How to Create a New Locality**](https://github.com/ArctosDB/arctos/wiki/How-to-Create-a-New-Locality)
 
 [**How to Create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
