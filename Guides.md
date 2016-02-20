@@ -9,6 +9,8 @@
 
 [**How to Bulkload Specimen Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Specimen-Data)
 
+[**How to Correct Latitude, Longitude, and Max Error of a Locality either Manually or using GeoLocate**](https://github.com/ArctosDB/arctos/wiki/How-to-Correct-Latitude,-Longitude,-and-Max-Error-of-a-Locality-either-Manually-or-using-GeoLocate)
+
 [**How to Create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
 
 [**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-create,-edit,-and-find-loans)
@@ -26,7 +28,5 @@
 [**How to Make an Accession**](https://github.com/ArctosDB/arctos/wiki/How-to-make-an-Accession)
 
 [**How to Make and Edit Containers**](https://github.com/ArctosDB/arctos/wiki/How-to-Make-and-Edit-Containers)
-
-[**How to Correct Latitude, Longitude, and Max Error of a Locality either Manually or using GeoLocate**](https://github.com/ArctosDB/arctos/wiki/How-to-Correct-Latitude,-Longitude,-and-Max-Error-of-a-Locality-either-Manually-or-using-GeoLocate)
 
 [**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
