@@ -7,8 +7,6 @@
 
 [**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-Create,-Edit,-and-Find-Loans)
 
-[**How to Edit Coordinates for One Specimen**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-Coordinates-for-One-Specimen)
-
 [**How to Enter Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Data)
 
 [**How to Enter Specimens in the Field**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Specimens-in-the-Field)
