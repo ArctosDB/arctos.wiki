@@ -74,13 +74,15 @@ Congratulations! You have just made a freezer box that can be found in the large
 
 * Click “Edit this container (new window)”. A new window should pop up which will allow you to edit any information regarding this container. 
 
-   * This is also where you can Delete a Container.
+   * This is also where you can Delete a Container if necessary.
 
-5.	Once you have finished editing, click the pink “Update” button just above the “Checked By” field. 
+* Once you have finished editing, click the pink “Update” button just above the “Checked By” field. 
 
-All finished! You can exit out of this window and look at the new changes by going back to the “Find Container” page and clicking on the “Search” button again to refresh the page without having to re-enter the barcode. 
+All finished! You can exit this window and look at the new changes by going back to the “Find Container” page and clicking on the “Search” button again to refresh the page without having to re-enter the barcode. 
 
-Making a Container Series:
+
+
+### Making a Container Series:
 
 This will allow you to upload barcodes into Arctos. Barcodes will later have to be edited in “Container Edit” before use. 
 
