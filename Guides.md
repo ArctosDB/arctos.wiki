@@ -3,8 +3,6 @@
 
 [**Helpful Introduction**](https://github.com/ArctosDB/arctos/wiki/Helpful-Introduction)
 
-[**How to Assign Specimens to Positions Within a Container**](https://github.com/ArctosDB/arctos/wiki/How to assign specimens or specimen holders (e.g. cryovials) to positions within a container)
-
 [**How to Bulkload Barcodes to Specimen Parts**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
 [**How to Bulkload Specimen Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Specimen-Data)
@@ -26,6 +24,8 @@
 [**How to Enter Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Data)
 
 [**How to Enter Specimens in the Field**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Specimens-in-the-Field)
+
+[**How to Install Tissue Cryovials Into a Freezer Box**](https://github.com/ArctosDB/arctos/wiki/How-to-Install-Tissue-Cryovials-Into-a-Freezer-Box)
 
 [**How to Invite an Operator**](https://github.com/ArctosDB/arctos/wiki/How-to-invite-an-Operator)
 
