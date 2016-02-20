@@ -15,7 +15,7 @@
 
 [**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-create,-edit,-and-find-loans)
 
-[**How to Edit an Individual Specimen**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-an-Individual-Specimen)
+[**How to Edit Catalog Numbers or Barcodes for Individual Specimens**](https://github.com/ArctosDB/arctos/wiki/How to Edit Catalog Numbers or Barcodes for Individual Specimens)
 
 [**How to Edit Coordinates for One Specimen**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-Coordinates-for-One-Specimen)
 
