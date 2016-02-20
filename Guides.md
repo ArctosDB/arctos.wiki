@@ -33,4 +33,4 @@
 
 [**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
 
-{**Miscellaneous General Locality Edits**](https://github.com/ArctosDB/arctos/wiki/Miscellaneous-General-Locality-Edits)
+[**Miscellaneous General Locality Edits**](https://github.com/ArctosDB/arctos/wiki/Miscellaneous-General-Locality-Edits)
