@@ -16,7 +16,7 @@ To make an individual container, barcodes must be uploaded FIRST. If that has no
 
 * Container Type - Choose an appropriate container type from the drop down list. Note that anything with “label” in it will not work. A “label” is not a container. 
 
-* # Positions - This field is only used for creating boxes with defined positions for vials (e.g., boxes for frozen tissues, embryos, or parasite vials). Do not use this if you are creating a rack, tray, shelf, freezer, or anything else that will be a parent container of other containers.
+* '# Positions' - This field is only used for creating boxes with defined positions for vials (e.g., boxes for frozen tissues, embryos, or parasite vials). Do not use this if you are creating a rack, tray, shelf, freezer, or anything else that will be a parent container of other containers.
 
 * Description - If desired add a description of what the container is. For example, a container that has the Label “Pos.1 Tray 2 – Rack A” could have the description “First position from the front of Tray 1 - Rack A.” The label “Shelf 3” could have the description “Third shelf from the top of Freezer 1”.  
 
@@ -26,7 +26,7 @@ To make an individual container, barcodes must be uploaded FIRST. If that has no
 
    * You must have an appropriate place to put your container. Otherwise it will not be connected with our institution which will make it difficult to search for. To find an appropriate place for your container, do the following: 
 
-      *Physically look for an available position in your collection and note the parent container. 
+      * Physically look for an available position in your collection and note the parent container. 
 
 •	In Arctos, search for the parent container in “Find Container” by entering its label and container type. (Make sure you are choosing the one that belongs to NMU by looking at the institution acronym on the edit page). 
 
