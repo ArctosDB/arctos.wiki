@@ -20,7 +20,7 @@ For efficiency, every vial, cryovial, envelope or box should have its own unique
 
 ***
 
-### Editing objects already entered into slots.
+### Editing objects already entered into slots
 
 * To edit an individual slot in a container (e.g., freezer box), search for the container that holds the slot to be edited (use Manage Data > Object Tacking > Find Container). 
 
