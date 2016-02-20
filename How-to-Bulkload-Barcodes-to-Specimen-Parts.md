@@ -1,10 +1,10 @@
-This describes how to bulkload barcodes to specimen parts. Note that the barcodes you wish to assign must first be made into containers BEFORE you assign them to specimen parts. (See “Making Containers” page in How To Arctos). 
+This describes how to bulkload barcodes to specimen parts. Note that the barcodes you wish to assign must first be made into containers BEFORE you assign them to specimen parts. (See the “Making Containers” page in How To Arctos). 
 
-Use the Arctos drop-down menus to select Enter Data > Batch Tools > Parts >> Containers
+To begin, use the Arctos drop-down menus to select Enter Data > Batch Tools > Parts >> Containers
 
-This will bring you to a new page that allows you to download a CSV template that can be opened and edited in your favorite spreadsheet software.  Alternatively you can create your own file, but make sure it is saved in csv format (comma delimitated).  
+This will bring you to a new page that allows you to download a CSV template that can be opened and edited in your favorite spreadsheet software.  Alternatively you can create your own file, but make sure it has the headers listed below and is saved in CSV format (comma delimitated).  
 
-Open the template, and fill in the fields as follows:
+Open the template as a spreadsheet (e.g., in Excel), and fill in the columns beneath the headers as follows:
 
 * OTHER_ID_TYPE - type the words “catalog number”
 
@@ -20,11 +20,13 @@ Open the template, and fill in the fields as follows:
 
 * BARCODE - indicate the barcode to be assigned to the container
   
-Before uploading the excel file that has been created, one must delete the return space at the bottom of the text. This is done by opening the file in any text reading program, scroll down to the bottom of the file, delete the return space and save. Excel automatically adds this space and it is NOT compatible with Arctos.
+Save the file (retaining the CSV format). Before uploading the resulting file you may need to delete any extra carriage returns (i.e., blank lines) at the bottom of the file. Open the file in any text editor (e.g., Notepad or Notepad++ - NOT Microsoft Word), scroll down to the bottom of the file, delete the extra line(s) and save. Excel automatically adds this extra line and it is not compatible with Arctos.
 
-Once saved the file can be uploaded, make certain there is a dialog window that saying “Success!”   
-If there is no "Success" legend, you may wish to search for the specimens entered in Arctos to strat troubleshooting the issue. Here a few things to check for:   
-* Make sure the specimen exists. Sometimes things get missed, if that is the case, delete this specimen from your excel file and re-upload it. (Make sure to keep a log of those specimens that are not entered in to Arctos).    
+Select "Choose File" to browse to the file that you just edited.  Click the "Upload this File" button.  If the upload worked you should see a dialog window indicating “Success!” 
+
+If the upload was not successful, you will need to troubleshoot the problem. Search for the specimens that you are working with in Arctos and check for the following:
+
+* Make sure all specimens in your bulkload file exist. If any are not recorded in the database, delete those specimens from the file and re-upload it. (It is a good idea to keep a record of specimens that are not entered in to Arctos).    
 * Check to see what the specimen is categorized as. For example, one may think it is a “skin” while it is categorized as “study skin” or “flat skin”.    
 * The container type might need to be changed. You can only use a container type category that exists within Arctos such as vial, tag, cryovial, etc.
 * Re-upload the file, this time it should go through.    
