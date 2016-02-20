@@ -9,6 +9,8 @@
 
 [**How to Bulkload Specimen Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Specimen-Data)
 
+[**How to Create a New Locality**](https://github.com/ArctosDB/arctos/wiki/How-to-Create-a-New-Locality)
+
 [**How to Create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
 
 [**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-create,-edit,-and-find-loans)
