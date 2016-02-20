@@ -13,10 +13,4 @@ Every cryovial must have its own unique barcode before assigning them to a posit
 * The user may need to highlight the target slot by clicking the "Tab" or positioning the cursor in it.   
 * The user should be mindful that the right barcode is put in the desired spot. This is necessary because the scanner sometimes scans adjacent barcodes.    
 * To prevent this problem, the user can use a piece of paper with a barcode sized hole in it to block all neighboring barcodes but the one the user intends to scan.   
-* Once scanned, the user will identify two of the barcodes in that slot. One is the barcode and the other is the label, which is the same as the barcode.   
-
-Editing objects already entered into slots.   
-* To edit an individual slot, in the database go to the box that the slot was originally included.  
-* On the right side of the screen, there will be a list of all children containers (in this case, slots).
-* Go to the slot you wish to change and click “Edit”.  
-* You will be brought to that slot’s edit page and can either move the child container (cryovial) or delete it all together.
+* Once scanned, there will be two of the barcodes displayed in that position. One is the barcode number and the other is the label, which is usually the same as the barcode, sometimes it.
