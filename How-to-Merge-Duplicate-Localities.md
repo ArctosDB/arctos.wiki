@@ -1,5 +1,5 @@
 If you notice that there are many localities that have the same specific locality and the same coordinates you will want to merge them into one.
-* From the arctos home page, hover over “Manage Data” at the top and from the drop down hover over  “Location” and from that drop down select “Find Locality”.
+* From the Arctos homepage, hover over “Manage Data” at the top and from the drop down hover over  “Location” and from that drop down select “Find Locality”.
 * Input the criteria you want to find your locality, such as Specific Locality, Locality ID, etc., and click “Search”.
 * Under one of the localities you want to merge, click “check for duplicates”.
 * Scroll down till you see the "merge checked localities with this locality" button.
