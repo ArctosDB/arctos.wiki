@@ -5,7 +5,7 @@
 
 ### [Guides for basic tasks in Arctos](https://github.com/ArctosDB/arctos/wiki/Guides)
 
-### https://github.com/ArctosDB/arctos/wiki/How-to-Create-or-Edit-Content-on-the-Arctos-Wiki
+### [How to Create or Edit Content on the Arctos Wiki](https://github.com/ArctosDB/arctos/wiki/How-to-Create-or-Edit-Content-on-the-Arctos-Wiki)
 
 ### Table of Contents
 Look right for subpage tree!
