@@ -8,13 +8,9 @@ Use the Arctos drop-down menus to select Manage Data > Object Tracking > Create 
 
 * Create a CSV (comma delimited) file with column headers that match the fields shown in the table on the page that comes up.
 
-   * “Container_Type” - Choose a container type for the barcode. For example, if the barcode series that you are uploading will be used for tissue vials
+   * “Container_Type” - Choose the most appropriate container type that represents how the barcodes will be used in your collection. For example, if the barcode series that you are uploading will be used for tissue vials, select "cryovial label".  If the barcode will be used for whole specimens, select "specimen label".  Specimens and their parts are not containers and therefore are not on this list. Nor are specific types of containers, which will be associated with a given barcode when it is assigned later to a particular specimen.
 
-This would be the If you are uncertain how a specific barcode will eventually be used in your collection, choose a temporary container type (e.g., specimen label). Specimens and their parts are not containers and therefore are not on this list. 
-
-     * For creating a series for specimens/specimen parts - For instance, “vial” should be selected for specimens in vials, “specimen label” should be selected for skins with only an attached tag, and so on. 
-
-   * “Label” – This can be the same as “Barcode" for now but can be edited later to provide more descriptive text.
+   * “Label” – This can be the same as “Barcode" but could also include descriptive text.
 
    * “Barcode” - Choose a set of barcodes to use. Be sure to include their correct prefix. Usually this is already on the barcode itself, e.g., “NMU” if the barcode is NMU10000, NMU10001, etc.
 
