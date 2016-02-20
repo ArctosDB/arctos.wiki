@@ -15,7 +15,7 @@
 
 [**How to Create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
 
-[**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-create,-edit,-and-find-loans)
+[**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-Create,-Edit,-and-Find-Loans)
 
 [**How to Edit Catalog Numbers for Individual Specimens**](https://github.com/ArctosDB/arctos/wiki/How to Edit Catalog Numbers for Individual Specimens)
 
