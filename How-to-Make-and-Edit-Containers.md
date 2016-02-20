@@ -1,32 +1,22 @@
 To make an individual container, barcodes must be uploaded FIRST. If that has not been done yet, see “Making a Container Series”
 
-From the Arctos drop-down menus select Manage Data > Object Tracking > Find Container
+**From the Arctos drop-down menus select Manage Data > Object Tracking > Find Container**
 
-* Search for the barcode you wish to use on the box, freezer, room, etc. in the second field titled “Barcode (comma-list OK). 
+* Search for the barcode you wish to use on the box, freezer, room, etc. in the second field titled “Barcode (comma-list OK). This includes the barcode prefix and unique character string.
 
-* Click “Search” at the bottom of the page.
+* Click “Search” at the bottom of the page. The barcode should pop up on the right side of the page under the file “The Universe”.
 
-* The barcode should pop up in the right side of the page under the file “The Universe”.
+* Click the checkbox next to the barcode and another set of information will appear on the right titled “Container Details”
 
-* Check the box next to your barcode and another box will pop up on the right titled “Container Details”
+* Click “Edit this Container (new window)” and a new window will come up that will allow you to describe the container that you wish to be associated with the barcode.
 
-* Click “Edit this Container (new window)” and a new window will come up.
+**“Edit Container” Page** - On this page you will need to fill the following fields:
 
-“Edit Container” Page
+* Label - This is what you wish to call the container. The label can be descriptive text that is convenient for internal container tracking.  It is not constrained by limitations associated with barcodes and catalog numbers.  E.g., Pos.5 Tray 1 – Rack A, W-2, Shelf 3, Tray 2, etc…. This will be shown when a specimen or other container is searched for in “Find Container”. 
 
-•	“Label” 
+* Container Type - Choose an appropriate container type from the drop down list. Note that anything with “label” in it will not work. A “label” is not a container. 
 
-o	This is what you wish to call the container. Ie; Pos.5 Tray 1 – Rack A, W-2, Shelf 3, Tray 2, etc…. This will be shown when a specimen or other container is searched for in “Find Container”. 
-
-•	“Container Type”
-
-o	 Choose an appropriate container type from the drop down list. 
-
-•	Note that anything with “label” in it will not work. A “label” is not a container. 
-
-•	“# Positions”
-
-o	ONLY FOR FROZEN TISSUE BOXES! Do not use this if you are creating a rack, tray, shelf, freezer, or anything else that will be a parent container of other containers.
+* # Positions - This field is only used for creating boxes with defined positions for vials (e.g., boxes for frozen tissues or parasite vials). Do not use this if you are creating a rack, tray, shelf, freezer, or anything else that will be a parent container of other containers.
 
 •	This is only used for boxes with slots for frozen tissue, embryos, or parasites.
 
