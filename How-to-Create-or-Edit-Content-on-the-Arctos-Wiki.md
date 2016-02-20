@@ -7,7 +7,7 @@
 * Need to have Owner privileges; file an issue on GitHub to gain access. 
 * Go to Edit. 
 * Please add the Arctos header to all new Wiki Pages. 
-* Get text block, edit as needed, using icon edit tools and headers (h1,h2 etc) at top of text box. 
+* Using text box, create or edit as needed. You will need to use icon edit tools and headers (h1,h2 etc) at top of text box, and html editing tools. Click on the help (question mark) icon to get some suggestions for doing headers, lists etc.
 * Save.
 
 ## II. Add Images:
