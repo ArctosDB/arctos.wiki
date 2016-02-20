@@ -15,8 +15,6 @@
 
 [**How to Invite an Operator**](https://github.com/ArctosDB/arctos/wiki/How-to-invite-an-Operator)
 
-[**How to Make an Accession**](https://github.com/ArctosDB/arctos/wiki/How-to-Make-an-Accession)
-
 [**How to Make and Edit Containers**](https://github.com/ArctosDB/arctos/wiki/How-to-Make-and-Edit-Containers)
 
 [**How to Manually Barcode a Single Part**](https://github.com/ArctosDB/arctos/wiki/How to manually barcode a single part)
