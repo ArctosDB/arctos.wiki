@@ -1,5 +1,6 @@
 So far, we have learned how to assign or correct coordinates and error manually and through GeoLocate. Although this is the task you will likely encounter most frequently, there are a few other items on the Edit Locality page that may be of interest.
 * Higher Geography
+ * Higher geography is used to describe the larger geography under which a specific locality falls. This is helpful so that other users and researchers can better appreciate in what general part of the world a specimen is located in, and make estimates about its general range. E.g. if your locality is a small village in a certain province of Papua New Guinea, the higher geography would be this province.
  * To reassign the higher geography of a locality, go to the Locality tab of a specimen, click "Edit Locality", and click on the gray-green “Change for this Locality” button under "Higer [sic] Geography" to open up a new window.
  * Type in a search term and click “Find Matches” to bring up a list of results. It is helpful to search for the most specific geographic level you can. In most cases, this will be the county.
   * Arctos will not make any guesses as to which county you want to specify. Instead, it will return a list of results containing your search phrase. Make sure you select the right entry.
