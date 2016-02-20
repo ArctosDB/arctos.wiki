@@ -8,7 +8,8 @@ If you do not have a Bulkload Specimen Data sheet, begin with the Bulkload Build
 
 **Bulkload Builder:** The first small table is the groups of fields available to use.
 
-1. Select which ones you want to save time on selecting individual fields in the larger table below. The following are the groups most relevant to our collection:
+Select which ones you want to save time on selecting individual fields in the larger table below.
+The following are the groups most relevant to our collection:
 * Required
 * Coordinate Meta
 * DMS Coordinates
@@ -20,11 +21,11 @@ If you do not have a Bulkload Specimen Data sheet, begin with the Bulkload Build
 * The Rest
 
 From the larger table, you will see the fields that were selected as part of the group selected above.
-2. Those that were not selected and need to be are as follows:
+Those that were not selected and need to be are as follows:
 * DEC_LAT
 * DEC_LONG
 
-There are some fields that will never be used four our collection’s purposes and therefore do not need to be in your file. 3. So, **unselect** the following:
+There are some fields that will never be used four our collection’s purposes and therefore do not need to be in your file. So, **unselect** the following:
 * LOADED
 * LATMIN
 * LATSEC
