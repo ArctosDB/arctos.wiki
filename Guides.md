@@ -17,6 +17,8 @@
 
 [**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-create,-edit,-and-find-loans)
 
+[**How to Create or Edit Content on the Arctos Wiki**](https://github.com/ArctosDB/arctos/wiki/How-to-Create-or-Edit-Content-on-the-Arctos-Wiki)
+
 [**How to Edit Catalog Numbers for Individual Specimens**](https://github.com/ArctosDB/arctos/wiki/How to Edit Catalog Numbers for Individual Specimens)
 
 [**How to Edit Coordinates and Max Error of a Locality either Manually or using GeoLocate**](https://github.com/ArctosDB/arctos/wiki/How-to-Edit-Coordinates-and-Max-Error-of-a-Locality-Manually-or-using-GeoLocate)
