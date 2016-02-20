@@ -35,6 +35,7 @@ To make an individual container, barcodes must be uploaded FIRST. If that has no
       * When you are finished click “Update” near the bottom of the page. 
 
 
+
 **Here is an example:** You are making a new freezer box. You know it will be placed in the -80 freezer in Room 2212 on the top shelf, rack A, tray 1, and in the last position on that tray.
 
 * In Arctos: Manage Data > Object Tracking > Find Container
@@ -54,33 +55,26 @@ To make an individual container, barcodes must be uploaded FIRST. If that has no
 Congratulations! You have just made a freezer box that can be found in the large freezer in Room 2212 on the top shelf in rack A, tray 1, and in the last position on that tray.
 
 
+
 ### Finding and Editing an Individual Container:
 
-Use the Arctos dropdown menus to select Manage Data > Object Tracking > Find Container 
+**Use the Arctos dropdown menus to select Manage Data > Object Tracking > Find Container** 
 
-* Enter the container’s barcode in the “Barcode (comma-list OK) field on the left of the page. 
+* Enter the container’s barcode in the “Barcode (comma-list OK)" field on the left of the page. 
 
-* “comma-list OK” means you can enter a list of barcodes ONLY separated by commas and they will all show up at once! Ie; NMU10093,NMU10094,NMU10094…. Etc. 
+   * “comma-list OK” means that you can enter a list of barcodes ONLY separated by commas (no spaces) and they will all show up at once. E.g., NMU10093,NMU10094,NMU10094…. 
 
-You should not need to enter any other information.
+   * You should not need to enter any other information.
 
-2.	Click “Search” down at the bottom of the screen. 
+* Click the “Search” buton at the bottom of the screen and a list of successional folders should appear, beginning with “The Universe”. 
 
-A list of successional folders should appear that begins with “The Universe”. 
+* Click on the empty box next to the container you wish to edit. “Container Details” should pop up on the right half of the page, listing the Container Type, Label, Description, Barcode, and Install Date. 
 
-3.	Click on the empty box next to the container you wish to edit.
+   * This is a good opportunity to double-check that the information is correct. 
 
-“Container Details” should pop up on the right half of the page. 
+* Click “Edit this container (new window)”. A new window should pop up which will allow you to edit any information regarding this container. 
 
-It should list the Container Type, Label, Description, Barcode, and Install Date. 
-
-•	This is a good way to double check that the information is correct. 
-
-4.	Click “Edit this container (new window)”
-
-A new window should pop up which will allow you to edit any information regarding this container. 
-
-•	This is also where you can Delete a Container.
+   * This is also where you can Delete a Container.
 
 5.	Once you have finished editing, click the pink “Update” button just above the “Checked By” field. 
 
