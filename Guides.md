@@ -32,3 +32,5 @@
 [**How to Make and Edit Containers**](https://github.com/ArctosDB/arctos/wiki/How-to-Make-and-Edit-Containers)
 
 [**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
+
+{**Miscellaneous General Locality Edits**](https://github.com/ArctosDB/arctos/wiki/Miscellaneous-General-Locality-Edits)
