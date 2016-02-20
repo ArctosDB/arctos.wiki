@@ -22,10 +22,10 @@ For efficiency, every vial, cryovial, envelope or box should have its own unique
 
 ### Editing objects already entered into slots.
 
-To edit an individual slot, in the database go to the box that the slot was originally included.
+* To edit an individual slot in a container (e.g., freezer box), search for the container that holds the slot to be edited (use Manage Data > Object Tacking > Find Container). 
 
-On the right side of the screen, there will be a list of all children containers (in this case, slots).
+* Click the checkbox next to the container to reveal the Container Details box.  Click "Edit this container".
 
-Go to the slot you wish to change and click “Edit”.
+* On the right side of the Edit Container screen there will be a list of all children containers (e.g., slots in the freezer box). Go to the position you wish to change and click “Edit”.
 
-You will be brought to that slot’s edit page and can either move the child container (cryovial) or delete it all together.
+* You will be brought to that position’s edit page.  From here you can edit details for the position, move a child container (e.g., cryovial) into the position, delete the position, etc.
