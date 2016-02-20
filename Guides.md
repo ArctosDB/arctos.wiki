@@ -11,8 +11,6 @@
 
 [**How to Enter Specimens in the Field**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Specimens-in-the-Field)
 
-[**How to Install Tissue Cryovials Into a Freezer Box**](https://github.com/ArctosDB/arctos/wiki/How-to-Install-Tissue-Cryovials-Into-a-Freezer-Box)
-
 [**How to Manually Barcode a Single Part**](https://github.com/ArctosDB/arctos/wiki/How to manually barcode a single part)
 
 [**How to Merge Duplicate Localities**](https://github.com/ArctosDB/arctos/wiki/How-to-Merge-Duplicate-Localities)
