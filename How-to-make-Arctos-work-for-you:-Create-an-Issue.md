@@ -1,10 +1,8 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 #### General
+Arctos is a collaborative effort to provide a comprehensive collection management information system. As such, improvements to Arctos can come from any Arctos user. Suggested improvements can include simple coding bug fixes, the addition/deletion of data fields or menu items, new forms/buttons/functions to streamline collection processes - anything that will help Arctos users better manage and access Arctos data/specimens/objects.
 
-##### Why is everyone ignoring me ?
-Issues with no prioritization or milestone are unlikely to be dealt with in a timely manner. Please read this entire document, and become active in discussing and categorizing Issues which are important to you.
-
-##### Filing
+##### Filing an Issue
 Carefully check for existing Issues, including Closed Issues; comment or re-open rather than opening a new Issue if possible. If the new Issue is only partially related to an existing Issue, create references with hashtag-issuenumber (#99999).
 
 It is advisable to send email to the [Arctos Group](https://groups.google.com/forum/#!forum/Arctos) or [Advisory Committee](https://groups.google.com/forum/#!forum/arctos-ac) in conjunction with filing an Issue, but email (which becomes lost, diluted, or ignored) is never a suitable replacement for filing an Issue.
