@@ -116,19 +116,17 @@ This is used to convert barcodes into containers in bulk. Converting barcodes in
 
 **Use the Arctos dropdown menus to select Manage Data > Object Tracking > Bulk Edit Container**
 
-* Create a CSV (comma delimited) document with the correct headings. Headings are listed on the Bulk Edit Container page,  but can also be found by clicking the blue “view template” above the bulletin list. 
+* Create a CSV (comma delimited) document with the correct headings. Headings are listed on the Bulk Edit Container page.  A template is available by clicking the blue “Get a template” above the table on the Bulk Edit Container page. 
 
-2.	Open the file and fill in as follows:
+  * **BARCODE** - The barcode series you are working with.
 
-•	BARCODE: The barcode series you are working with.
+  * **LABEL** - For specimens, this is the same as the barcode, although you could choose to add other information (e.g., liver, kidney, etc.). For parent containers, this could provide a description of container location (e.g., shelf 1, rack A, tray 1 – rack B, etc.).
 
-•	LABEL: For specimens, this is the same as the barcode. For actual containers, this is the name of the container it will be. Ie; shelf 1, rack A, tray 1 – rack B, etc.
+  * **OLD_CONTAINER_TYPE** - The type of container it was given when the barcodes were first uploaded. Usually “specimen label” but if this does not work or you are unsure, you can always double check by going to “Find Container” and searching for the barcode. It will say the container type next to the barcode. For example “NMU10800 (specimen label)”.
 
-•	OLD_CONTAINER_TYPE: The type of container it was given when the barcodes were first uploaded. Usually “specimen label” but if this does not work or you are unsure, you can always double check by going to “Find Container” and searching for the barcode. It will say the container type next to the barcode. For example “NMU10800 (specimen label)”.
+  * **CONTAINER_TYPE** - The new type of container you want. If you are unsure of what to use, on the “Bulk Edit Container” page there is a link next to CONTAINER_TYPE that shows a list of what is accepted. Choose the best one that best fits what container you are making.
 
-•	CONTAINER_TYPE: The new type of container you want. If you are unsure of what to use, on the “Bulk Edit Container” page there is a link next to CONTAINER_TYPE that shows a list of what is accepted. Choose the best one that best fits what container you are making.
-
-o	REMEMBER: Labels are not containers. This is why it must be changed. 
+    * Remember that Labels are not containers. This is why it must be changed. 
 
 •	DESCRIPTION: This is mainly used for larger containers and not specimen parts. For example; Tray 1 – Rack A would have a description of “First tray in Rack A”.
 
