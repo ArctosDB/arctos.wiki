@@ -7,8 +7,6 @@
 
 [**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-Create,-Edit,-and-Find-Loans)
 
-[**How to Enter Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Enter-Data)
-
 [**How to Manually Barcode a Single Part**](https://github.com/ArctosDB/arctos/wiki/How to manually barcode a single part)
 
 [**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
