@@ -1,0 +1,8 @@
+Verbatim locality is the letter-for-letter, word-for-word locality description of a specimen as written by a collector in their field notes. Even though the collector may make mistakes in their field notes, such as typos, coordinates, name of locality, etc., it is important to have the exact transcription of what the collector wrote down for the locality. Often, knowing the verbatim locality can give people an insight into the "train of thought" of the collector at the time of collecting the specimen, which is useful when trying to deduce the actual specific locality of the specimen, among other things.
+
+Occasionally, the verbatim locality data may be entered incorrectly into Arctos, and you'll want to revise it if you have access to the original field notes. However, you can't simply edit the verbatim locality on the Edit Locality page. Where do you go to do so?
+
+Note: in Arctos, Specific Locality is tied to Locality ID, whereas Verbatim Locality is tied to Collecting Event. It may be a little bit confusing and counterintuitive at first, but it is important to remember this to understand the relationship between Specific Locality and Verbatim Locality.
+* Go to the Locality tab of a specimen.
+* Under "Collecting Event" on the left side of the page, click "[Edit Event]".
+* You will see a field labeled "Verbatim Locality". Edit this field in accordance to the original field notes. Additionally, you may put in other data, such as verbatim date, and verbatim coordinates as necessary. Save your changes.
