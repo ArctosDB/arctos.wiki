@@ -5,8 +5,6 @@
 
 [**How to Assign a Barcode to an Individual Specimen**](https://github.com/ArctosDB/arctos/wiki/How to Assign a Barcode to an Individual Specimen)
 
-[**How to Assign Specimens or Specimen Holders (e.g. Cryovials) to Positions Within a Container**](https://github.com/ArctosDB/arctos/wiki/How to Assign Specimens or Specimen Holders (e.g. Cryovials) to Positions Within a Container)
-
 [**How to Bulkload Barcodes to Specimen Parts**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
 [**How to Bulkload Specimen Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Specimen-Data)
