@@ -5,9 +5,10 @@ Improvements to Arctos can come from any Arctos user. Suggested improvements can
 
 Changes to Arctos are submitted, discussed, prioritized, and tracked to completion using Issues in [GitHub](https://github.com). Once an Issue is created it will be reviewed by the Arctos Advisory Committee. Issues that do not require a discussion (bug fixes or broken forms/functions) will be resolved by Arctos programmers. An Issue requiring discussion will be considered by the Arctos Advisory Committee, the Issue author, and other interested users - Issues and discussions are open to all. The discussion of an Issue occurs within the comments of the Issue.
 
-#### How to File an Issue
-To file an Issue you will need to create a username and login to Github, but you can view and search current Arctos Issues here, <https://github.com/ArctosDB/arctos/issues>.
+You can view and search current Arctos Issues here, <https://github.com/ArctosDB/arctos/issues>.
 
+#### How to File an Issue
+To file an Issue you will need to create a username and login to Github.
 [Click here to file a new Issue](https://github.com/ArctosDB/arctos/issues/new)
 
 #### Assignee
