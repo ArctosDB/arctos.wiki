@@ -10,31 +10,31 @@ To make an individual container, barcodes must be uploaded FIRST. If that has no
 
 * Click “Edit this Container (new window)” and a new window will come up that will allow you to describe the container that you wish to be associated with the barcode.
 
-**“Edit Container” Page** - On this page you will need to fill the following fields:
+**Edit Container Page** - On this page you will need to fill the following fields:
 
-* Label - This is what you wish to call the container. The label could be descriptive text that is convenient for internal container tracking.  It is not constrained by limitations associated with barcodes and catalog numbers.  E.g., Pos.5 Tray 1 – Rack A, W-2, Shelf 3, Tray 2, etc…. This will be shown when a specimen or other container is searched for in “Find Container”. 
+* **Label** - This is what you wish to call the container. The label could be descriptive text that is convenient for internal container tracking.  It is not constrained by limitations associated with barcodes and catalog numbers.  E.g., Pos.5 Tray 1 – Rack A, W-2, Shelf 3, Tray 2, etc…. This will be shown when a specimen or other container is searched for in “Find Container”. 
 
-* Container Type - Choose an appropriate container type from the drop down list. Note that anything with “label” in it will not work. A “label” is not a container. 
+* **Container Type** - Choose an appropriate container type from the drop down list. Note that anything with “label” in it will not work. A “label” is not a container. 
 
-* '# Positions' - This field is only used for creating boxes with defined positions for vials (e.g., boxes for frozen tissues, embryos, or parasite vials). Do not use this if you are creating a rack, tray, shelf, freezer, or anything else that will be a parent container of other containers.
+* '**# Positions**' - This field is only used for creating boxes with defined positions for vials (e.g., boxes for frozen tissues, embryos, or parasite vials). Do not use this if you are creating a rack, tray, shelf, freezer, or anything else that will be a parent container of other containers.
 
-* Description - If desired add a description of what the container is. For example, a container that has the Label “Pos.1 Tray 2 – Rack A” could have the description “First position from the front of Tray 1 - Rack A.” The label “Shelf 3” could have the description “Third shelf from the top of Freezer 1”.  
+* **Description** - If desired add a description of what the container is. For example, a container that has the Label “Pos.1 Tray 2 – Rack A” could have the description “First position from the front of Tray 1 - Rack A.” The label “Shelf 3” could have the description “Third shelf from the top of Freezer 1”.  
 
-* Remarks - If desired add additional relevant information here. For example, the label “Pre-PCR Freezer” could have the remark “Pre-PCR freezer that holds DNA extracts, reagents, and temporarily holds specimen tissues.” 
+* **Remarks** - If desired add additional relevant information here. For example, the label “Pre-PCR Freezer” could have the remark “Pre-PCR freezer that holds DNA extracts, reagents, and temporarily holds specimen tissues.” 
 
-* Move to Barcode –  In this field put the barcode for the **parent** container in which the container that you are creating will belong. All containers must be put into other containers. Your university is the main parent container fo all collections within your university. The Universe is the ultimate parent container.
+* **Move to Barcode** –  In this field put the barcode for the **parent** container in which the container that you are creating will belong. All containers must be put into other containers. Your university is the main parent container fo all collections within your university. The Universe is the ultimate parent container.
 
    * You must have an appropriate place to put your container. Otherwise it will not be connected with our institution which will make it difficult to search for. To find an appropriate place for your container, do the following: 
 
       * Physically look for an available position in your collection and note the parent container. 
 
-•	In Arctos, search for the parent container in “Find Container” by entering its label and container type. (Make sure you are choosing the one that belongs to NMU by looking at the institution acronym on the edit page). 
+      * In Arctos, search for the parent container in “Find Container” by entering its label and container type. (Make sure you are choosing the one that belongs to NMU by looking at the institution acronym on the edit page). 
 
-•	Copy the barcode of the parent container into the “move to barcode” field in your new container’s edit page. 
+      * Copy the barcode of the parent container into the “move to barcode” field in your new container’s edit page. 
 
-•	When you are finished click “Update” near the bottom of the page. 
+      * When you are finished click “Update” near the bottom of the page. 
 
-•	Example: You are making a new freezer box. You know it will be placed in the large freezer in Room 2212 on the top shelf, rack A, tray 1 – rack A, and in the last position on that tray.
+      * Example: You are making a new freezer box. You know it will be placed in the large freezer in Room 2212 on the top shelf, rack A, tray 1 – rack A, and in the last position on that tray.
 
 o	In Arctos: Manage Data > Object Tracking > Find Container
 
