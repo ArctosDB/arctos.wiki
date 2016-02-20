@@ -116,7 +116,7 @@ This is used to convert barcodes into containers in bulk. Converting barcodes in
 
 **Use the Arctos dropdown menus to select Manage Data > Object Tracking > Bulk Edit Container**
 
-* Create a CSV (comma delimited) document with the correct headings. Headings are listed on the Bulk Edit Container page.  A template is available by clicking the blue “Get a template” above the table on the Bulk Edit Container page. 
+* Use your favorite spreadsheet software (e.g., Excel) to create a CSV (comma delimited) document with the correct headings. Headings are listed on the Bulk Edit Container page.  A template is available by clicking the blue “Get a template” above the table on the Bulk Edit Container page. 
 
   * **BARCODE** - The barcode series you are working with.
 
@@ -124,18 +124,18 @@ This is used to convert barcodes into containers in bulk. Converting barcodes in
 
   * **OLD_CONTAINER_TYPE** - The type of container it was given when the barcodes were first uploaded. Usually “specimen label” but if this does not work or you are unsure, you can always double check by going to “Find Container” and searching for the barcode. It will say the container type next to the barcode. For example “NMU10800 (specimen label)”.
 
-  * **CONTAINER_TYPE** - The new type of container you want. If you are unsure of what to use, on the “Bulk Edit Container” page there is a link next to CONTAINER_TYPE that shows a list of what is accepted. Choose the best one that best fits what container you are making.
+  * **CONTAINER_TYPE** - The new type of container you want. If you are unsure of what to use, on the “Bulk Edit Container” page there is a link next to CONTAINER_TYPE that shows a list of what is accepted. Choose the one that best fits the container you are making. Remember that Labels are not containers. 
 
-    * Remember that Labels are not containers. This is why it must be changed. 
+  * **DESCRIPTION** - This is mainly used for larger containers and not specimen parts. For example, Tray 1 – Rack A would have a description of “First tray in Rack A”.
 
-•	DESCRIPTION: This is mainly used for larger containers and not specimen parts. For example; Tray 1 – Rack A would have a description of “First tray in Rack A”.
+  * Save the file, retaining the CSV format. Re-open the file in a text editory (e.g., Notepad) and delete the extra carriage return (new line) at the end of the table and save the file. 
 
-BEFORE UPLOADING…. You must save (once), close the file (it will ask you to save again, don’t, it will make a new copy), and re-open it in notepad or some other text reader on your computer. Delete the return stroke at the end of the text and save the file. 
-NOW you can upload the file.
+  * Now you can upload the file.
 
-3.	You will be brought to a page that says “Validation complete” along with the information you just uploaded. It will ask you to check through all the data first before finalizing which is a good idea. Mistakes are no fun to fix.
+  * You will be brought to a page that says “Validation complete” along with the information you just uploaded. It will ask you to check through all the data first before finalizing. This is the best time to fix mistakes, so look closely!
 
-4.	To finalize the upload click “click here to finalize the upload” highlighted in blue at the top of the page. 
-Spiffy, all done. 
+  * To finalize the upload, click “click here to finalize the upload”, which is highlighted in blue at the top of the page. 
+
+  * All done. 
 ***
 
