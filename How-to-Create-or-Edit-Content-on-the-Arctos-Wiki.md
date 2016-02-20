@@ -12,11 +12,8 @@
 
 ## II. Add Images:
 First, give the image a URL: 
-Go to folder in code section: Tutorial images
-Open folder
-Click upload files
-Drag and drop
-Click on desired image, copy URL
+Go back out to GitHub Home and go to Code: find folder named Tutorial_images. Open folder. Click upload files.
+Drag and drop. Click on desired image, copy URL.
 
 Back to Text box
 Click on image icon above text box
