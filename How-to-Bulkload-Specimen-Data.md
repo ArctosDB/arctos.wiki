@@ -10,6 +10,7 @@
 •	When finished, click “Save Changes”.  
 •	The change will be saved and can be viewed when you run a new search for it.   
 o	Warning, If you try to refresh the page Arctos will give you an error message because the catalog number has changed.   
+
 **Give a Barcode to an Existing Specimen in the Database**:      
 1.	Start at the “Search Specimens” page.   
 2.	Enter in the “Collection” the specimen is in and the specimen’s “Catalog Number” and click “Search”.    
