@@ -156,7 +156,52 @@ The following is a complete breakdown of all fields and what data they should in
 * COLL_OBJECT_REMARKS
  * Any remarks about the collection object
 * PART_NAME_1
- * One of the parts being put into the collection, ie; tissue, skeleton, skull, skin, etc o This is TEXT SPECIFIC, must spell exactly how arctos spells it. • PART_CONDITION_1 o The condition of the part, ie; good, fair, bad, excellent. • PART_BARCODE_1 o You can assign barcodes to new or old specimens here if so desired. Otherwise it can also be done through the “Bulkload Barcodes to Specimen Parts”. • PART_CONTAINER_LABEL_1 o This also has to do with barcoding. If using a barcode use the barcode verbatim for the label. • PART_LOT_COUNT_1 o How many of that specimen you have. Usually just one (1) for skeletons, skins and skulls. May be two (2) if there was more than one tissue sample taken. • PART_DISPOSITION_1 o In collection • PART_REMARK_1 o Any remarks regarding the part. Can be left blank. • ATTRIBUTE_1 o Sex, total length, tail, hind foot, ear, or weight. • ATTRIBUTE_VALUE_1 o Male or female, measurement # • ATTRIBUTE_UNITS_1 o No units for male or female, measurement = cm and g unless specified otherwise. • ATTRIBUTE_REMARKS_1 o Remarks • ATTRIBUTE_DATE_1 o Same as collection or id date • ATTRIBUTE_DET_METH_1 o Method of finding the attribute, usually left blank. • ATTRIBUTE_DETERMINER_1 o Collector or identifier agent • COLLECTING_METHOD o Usually left blank unless told otherwise. • COLLECTING_SOURCE o Wild caught • ASSOCIATED_SPECIES o Not really needed • LOCALITY_ID o Not yet utilized; o Use if returning to the same location a number of times. • COLLECTING_EVENT_ID o Not yet utilized; o Use if returning to the same location a number of times. o (similar to accession and agent) • SPECIMEN_EVENT_REMARK o Any remarks about the trapping event. • SPECIMEN_EVENT_TYPE o Accepted place of collection • OTHER_ID_REFERENCES_1 o Any other id references
+ * One of the parts being put into the collection, ie; tissue, skeleton, skull, skin, etc o This is TEXT SPECIFIC, must spell exactly how arctos spells it.
+* PART_CONDITION_1
+ * The condition of the part, ie; good, fair, bad, excellent.
+* PART_BARCODE_1
+ * You can assign barcodes to new or old specimens here if so desired. Otherwise it can also be done through the “Bulkload Barcodes to Specimen Parts”.
+* PART_CONTAINER_LABEL_1
+ * This also has to do with barcoding. If using a barcode use the barcode verbatim for the label.
+* PART_LOT_COUNT_1
+ * How many of that specimen you have. Usually just one (1) for skeletons, skins and skulls. May be two (2) if there was more than one tissue sample taken.
+* PART_DISPOSITION_1
+ * In collection
+* PART_REMARK_1
+ * Any remarks regarding the part. Can be left blank.
+* ATTRIBUTE_1
+ * Sex, total length, tail, hind foot, ear, or weight.
+* ATTRIBUTE_VALUE_1
+ * Male or female, measurement #
+* ATTRIBUTE_UNITS_1
+ * No units for male or female, measurement = cm and g unless specified otherwise.
+* ATTRIBUTE_REMARKS_1
+ * Remarks
+* ATTRIBUTE_DATE_1
+ * Same as collection or id date
+* ATTRIBUTE_DET_METH_1
+ * Method of finding the attribute, usually left blank.
+* ATTRIBUTE_DETERMINER_1
+ * Collector or identifier agent
+* COLLECTING_METHOD
+ * Usually left blank unless told otherwise.
+* COLLECTING_SOURCE
+ * Wild caught
+* ASSOCIATED_SPECIES
+ * Not really needed
+* LOCALITY_ID
+ * Not yet utilized;
+ * Use if returning to the same location a number of times.
+* COLLECTING_EVENT_ID
+ * Not yet utilized;
+ * Use if returning to the same location a number of times.
+ * (similar to accession and agent)
+* SPECIMEN_EVENT_REMARK
+ * Any remarks about the trapping event.
+* SPECIMEN_EVENT_TYPE
+ * Accepted place of collection
+* OTHER_ID_REFERENCES_1
+ * Any other id references
 
 Before Bulkloading: At the bulkloading page, just above where you will click to choose your file to upload, Arctos will tell you if the bulkloader is currently being used. “There is nothing in the staging table. You are free to proceed” • As we know, Arctos is publicly shared. This is also true for the bulkloader. If another institution is bulkloading, this page will tell you who is using it and show their contact information (if they have any). • If you are using the bulkloader, your name and contact information will be shown and will stay up there if you do not clear the staging table after you are done. If you forget to delete your stuff from the staging table, you may end up getting some emails from other institutions asking when you will be done.
 
