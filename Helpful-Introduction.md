@@ -1,3 +1,4 @@
+![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 Introduction to Arctos
 
 **About Arctos**  
