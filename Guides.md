@@ -43,7 +43,12 @@
 
 [**How to Make an Accession**](https://github.com/ArctosDB/arctos/wiki/How-to-make-an-Accession)
 
+![](https://upload.wikimedia.org/wikipedia/commons/1/17/Fred_the_Bassador.jpg)
+
 [**How to Make and Edit Containers**](https://github.com/ArctosDB/arctos/wiki/How-to-Make-and-Edit-Containers)
+
+![](https://upload.wikimedia.org/wikipedia/commons/1/17/Fred_the_Bassador.jpg)
 
 [**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
 
+![](https://upload.wikimedia.org/wikipedia/commons/1/17/Fred_the_Bassador.jpg)
