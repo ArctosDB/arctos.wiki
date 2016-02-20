@@ -4,23 +4,23 @@ For efficiency, every vial, cryovial, envelope or box should have its own unique
 
 * Use the Arctos drop-down menus to select Manage Data > Object Tacking > Find Container
 
-* Use the search fields on the left side of the Find Container page to search for the parent container into which you want to install a lower-level container or specimen. 
+* Use the search fields on the left side of the Find Container page to search for the parent container into which you want to install a lower-level container or specimen. In this example you would search for a specific freezer box.
 
-* Click the checkbox next to your container to bring up a list of details on the right side of the page. Click on “Positions”.
+* Click the checkbox next to your container to bring up a list of details on the right side of the page. Click on “Positions” in this Container Details box.
 
-Enter the number of positions available in the freezer box. This is equal to the number of slots available in the box.
+* If no positions have been created, the software will prompt the user to create some. Enter the total number of positions available in the freezer box. 
 
-If no positions have been created, the software will prompt the user to create some.
+  * The software will then automatically create a grid depicting the positions in the container. For example, if you indicated the presence of 81 positions, the software generates a grid with fields for 81 positions.
 
-The software will then automatically create the same number of positions indicated in its description in grid format. For example, if user indicated the presence of 81 positions, the software generate 81 positions for their slots.
+* Scan or type the barcodes for each specimen into the appropriate slot in the container.
 
-At this point, the user can start to scan the barcodes into the slots.
+  * You will need to highlight the target slot by mousing to it. You can also tab through positions. You should be certain that the correct barcode is placed in the correct slot as this will be critical for proper retrieval of the specimen after it is installed. If you are scanning multiple vials in a box with small cap barcodes you must be careful not to scan adjacent barcodes accidentally. To prevent this problem, create a mask by cutting a barcode-sized hole in a piece of paper that you can slide from position to position over your freezer box. This will allow you to block the scanner from reading any barcodes other than the one that the user intends to scan.
 
-The user may need to highlight the target slot by clicking the "Tab" or positioning the cursor in it. The user should be mindful that the right barcode is put in the desired spot. This is necessary because the scanner sometimes scans adjacent barcodes. To prevent this problem, the user can use a piece of paper with a barcode sized hole in it to block all neighboring barcodes but the one the user intends to scan.
+  * Once scanned there will be two values in the slot - these are the barcode value and the label, which may or may not be identical to the barcode depending on how you defined it previously.
 
-Once scanned, the user will identify two of the barcodes in that slot. One is the barcode and the other is the label, which is the same as the barcode.
+***
 
-Editing objects already entered into slots.
+### Editing objects already entered into slots.
 
 To edit an individual slot, in the database go to the box that the slot was originally included.
 
