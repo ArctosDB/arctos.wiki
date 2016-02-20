@@ -9,3 +9,5 @@
 Look right for subpage tree!
 
 If you are looking for Documentation and other information on Arctos Collaborative Collection Management Solution, visit our extensive [Arctosdb.org](http://arctosdb.org) site. 
+
+Here's the link to [github and collaborative wikis](http://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/)
