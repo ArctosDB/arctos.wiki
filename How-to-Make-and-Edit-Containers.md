@@ -1,24 +1,25 @@
-**To create containers, barcodes must be uploaded FIRST.  In this proces you will associate the barcodes with a temporary container type. This is accomplished as described in “Making a Container Series” below. Once the barcodes have been uploaded into Arctos in this way, the containers that they represent can be edited as described **
+**To create containers, barcodes must be uploaded FIRST.  In this proces you will associate barcodes with a temporary container type. This is accomplished as described in “Creating a Container Series” below. Once the barcodes have been uploaded into Arctos, the containers that they represent can be edited as described in "Editing an Individual Container" and "Bulk Editing Containers".**
 
-### Making a Container Series
+### Creating a Container Series
 
 This will allow you to upload barcodes into Arctos. Barcodes will later have to be edited in “Container Edit” before use. 
 
-Manage Data > Object Tracking > Create Container Series 
+Use the Arctos drop-down menus to select Manage Data > Object Tracking > Create Container Series 
 
-1.	Create a CSV (comma delimited) file or recycle an old one and make fields that match the ones seen on the web page.
+* Create a CSV (comma delimited) file with column headers that match the fields shown in the table on the page that comes up.
 
-•	“Container Type”- Choose a container type that sufficiently represents the container. 
+   * “Container_Type” - Choose a container type for the barcode. For example, if the barcode series that you are uploading will be used for tissue vials
 
-o	(if you are unsure of what to put, use “specimen label” and change it later when needed)
+This would be the If you are uncertain how a specific barcode will eventually be used in your collection, choose a temporary container type (e.g., specimen label). Specimens and their parts are not containers and therefore are not on this list. 
 
-•	“Label” – This will be the same as “Barcode”. 
+     * For creating a series for specimens/specimen parts - For instance, “vial” should be selected for specimens in vials, “specimen label” should be selected for skins with only an attached tag, and so on. 
 
-•	“Barcode”- Choose a set of barcodes to use. Be sure to include their correct prefix. Usually this is already on the barcode itself, ie; “A0” or “NMU”.
+   * “Label” – This can be the same as “Barcode" for now but can be edited later to provide more descriptive text.
 
-•	“Institution Acronym”- NMU.
+   * “Barcode” - Choose a set of barcodes to use. Be sure to include their correct prefix. Usually this is already on the barcode itself, e.g., “NMU” if the barcode is NMU10000, NMU10001, etc.
 
-•	For creating a series for specimens/ specimen parts: Specimens and their parts are not containers and therefore are not on this list. Instead choose the most accurate container. For instance, “vial” should be selected for specimens in vials, “specimen label” should be selected for skins with only an attached tag, and so on. 
+   * “Institution_Acronym” - The acronym used by Arctos for your institution (e.g., MSB, NMU)
+
 
 2.	Click “Create Series” and it should navigate to a confirmation page that tells you the containers have been successfully uploaded. 
 
@@ -83,9 +84,9 @@ Congratulations! You have just made a freezer box that can be found in the large
 
 ***
 
-Bulk Editing Containers:
+### Bulk Editing Containers
 
-This is used to convert barcodes into containers. Converting barcodes into containers allows you to assign them to specimen parts or convert them into boxes, shelves, racks, ect…
+This is used to convert barcodes into containers in bulk. Converting barcodes into containers allows you to assign them to specimen parts or convert them into boxes, shelves, racks, etc…
 
 Manage Data > Object Tracking > Bulk Edit Container 
 
