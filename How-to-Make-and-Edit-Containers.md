@@ -84,40 +84,6 @@ Use the Arctos drop-down menus to select Manage Data > Object Tracking > Create 
 Congratulations! You have just made a freezer box that can be found in the large freezer in Room 2212 on the top shelf in rack A, tray 1, and in the last position on that tray.
 
 ***
-
-### Bulk Editing Containers
-
-This is used to convert barcodes into containers in bulk. Converting barcodes into containers allows you to assign them to specimen parts or convert them into boxes, shelves, racks, etc…
-
-Manage Data > Object Tracking > Bulk Edit Container 
-
-1.	Create a CSV (comma delimited) document with the correct headings. 
-
-•	Headings are listed in bulletins but can also be found by clicking the blue “view template” words above the bulletin list. 
-
-2.	Open the file and fill in as follows:
-
-•	BARCODE: The barcode series you are working with.
-
-•	LABEL: For specimens, this is the same as the barcode. For actual containers, this is the name of the container it will be. Ie; shelf 1, rack A, tray 1 – rack B, etc.
-
-•	OLD_CONTAINER_TYPE: The type of container it was given when the barcodes were first uploaded. Usually “specimen label” but if this does not work or you are unsure, you can always double check by going to “Find Container” and searching for the barcode. It will say the container type next to the barcode. For example “NMU10800 (specimen label)”.
-
-•	CONTAINER_TYPE: The new type of container you want. If you are unsure of what to use, on the “Bulk Edit Container” page there is a link next to CONTAINER_TYPE that shows a list of what is accepted. Choose the best one that best fits what container you are making.
-
-o	REMEMBER: Labels are not containers. This is why it must be changed. 
-
-•	DESCRIPTION: This is mainly used for larger containers and not specimen parts. For example; Tray 1 – Rack A would have a description of “First tray in Rack A”.
-
-BEFORE UPLOADING…. You must save (once), close the file (it will ask you to save again, don’t, it will make a new copy), and re-open it in notepad or some other text reader on your computer. Delete the return stroke at the end of the text and save the file. 
-NOW you can upload the file.
-
-3.	You will be brought to a page that says “Validation complete” along with the information you just uploaded. It will ask you to check through all the data first before finalizing which is a good idea. Mistakes are no fun to fix.
-
-4.	To finalize the upload click “click here to finalize the upload” highlighted in blue at the top of the page. 
-Spiffy, all done. 
-***
-
 ### Finding and Editing an Individual Container:
 
 **Use the Arctos dropdown menus to select Manage Data > Object Tracking > Find Container** 
@@ -142,5 +108,36 @@ Spiffy, all done.
 
 All finished! You can exit this window and look at the new changes by going back to the “Find Container” page and clicking on the “Search” button again to refresh the page without having to re-enter the barcode. 
 
-
 ***
+
+### Bulk Editing Containers
+
+This is used to convert barcodes into containers in bulk. Converting barcodes into containers allows you to assign them to specimen parts or convert them into boxes, shelves, racks, etc…
+
+**Use the Arctos dropdown menus to select Manage Data > Object Tracking > Bulk Edit Container**
+
+* Create a CSV (comma delimited) document with the correct headings. Headings are listed on the Bulk Edit Container page,  but can also be found by clicking the blue “view template” above the bulletin list. 
+
+2.	Open the file and fill in as follows:
+
+•	BARCODE: The barcode series you are working with.
+
+•	LABEL: For specimens, this is the same as the barcode. For actual containers, this is the name of the container it will be. Ie; shelf 1, rack A, tray 1 – rack B, etc.
+
+•	OLD_CONTAINER_TYPE: The type of container it was given when the barcodes were first uploaded. Usually “specimen label” but if this does not work or you are unsure, you can always double check by going to “Find Container” and searching for the barcode. It will say the container type next to the barcode. For example “NMU10800 (specimen label)”.
+
+•	CONTAINER_TYPE: The new type of container you want. If you are unsure of what to use, on the “Bulk Edit Container” page there is a link next to CONTAINER_TYPE that shows a list of what is accepted. Choose the best one that best fits what container you are making.
+
+o	REMEMBER: Labels are not containers. This is why it must be changed. 
+
+•	DESCRIPTION: This is mainly used for larger containers and not specimen parts. For example; Tray 1 – Rack A would have a description of “First tray in Rack A”.
+
+BEFORE UPLOADING…. You must save (once), close the file (it will ask you to save again, don’t, it will make a new copy), and re-open it in notepad or some other text reader on your computer. Delete the return stroke at the end of the text and save the file. 
+NOW you can upload the file.
+
+3.	You will be brought to a page that says “Validation complete” along with the information you just uploaded. It will ask you to check through all the data first before finalizing which is a good idea. Mistakes are no fun to fix.
+
+4.	To finalize the upload click “click here to finalize the upload” highlighted in blue at the top of the page. 
+Spiffy, all done. 
+***
+
