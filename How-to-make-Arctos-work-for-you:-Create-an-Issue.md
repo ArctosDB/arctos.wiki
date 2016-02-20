@@ -2,7 +2,7 @@
 Improvements to Arctos can come from any Arctos user. Suggested improvements can include simple coding bug fixes, the addition/deletion of data fields or menu items, new forms/buttons/functions to streamline collection processes - anything that will help Arctos users better manage and access Arctos data/specimens/objects.
 
 ##### Filing an Issue
-Changes to Arctos are submitted, discussed, prioritized and tracked to completion using [GitHub](https://github.com). 
+Changes to Arctos are submitted, discussed, prioritized and tracked to completion using [GitHub](https://github.com). To file an Issue you will need to create a username and login to Github, but you can view and search current Arctos Issues here, <https://github.com/ArctosDB/arctos/issues>.
 
 [Click here to file a new Issue](https://github.com/ArctosDB/arctos/issues/new)
 
