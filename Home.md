@@ -5,8 +5,6 @@
 
 ### [Guides for basic tasks in Arctos](https://github.com/ArctosDB/arctos/wiki/Guides)
 
-![](https://upload.wikimedia.org/wikipedia/commons/1/17/Fred_the_Bassador.jpg)
-
 ### Table of Contents
 Look right for subpage tree!
 
