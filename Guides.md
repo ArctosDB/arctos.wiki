@@ -39,6 +39,6 @@
 
 [**How to Manually Barcode a Single Part**](https://github.com/ArctosDB/arctos/wiki/How to manually barcode a single part)
 
-[**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
+[**How to Merge Duplicate Localities**](https://github.com/ArctosDB/arctos/wiki/How-to-Merge-Duplicate-Localities)
 
-[**Miscellaneous General Locality Edits**](https://github.com/ArctosDB/arctos/wiki/Miscellaneous-General-Locality-Edits)
+[**How to Search for Specimens**](https://github.com/ArctosDB/arctos/wiki/How-to-Search-for-Specimens)
