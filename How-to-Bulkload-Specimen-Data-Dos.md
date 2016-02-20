@@ -1,48 +1,49 @@
 
 
-Bulkloading Specimen Data Enter Data > Bulkloader > Bulkload Builder
+### **Bulkloading Specimen Data**
 
-    If you do not have a Bulkload Specimen Data sheet, begin with the Bulkload Builder.
+**Enter Data > Bulkloader > Bulkload Builder**
 
-Bulkload Builder: The first small table is the groups of fields available to use. 1. Select which ones you want to save time on selecting individual fields in the larger table below. The following are the groups most relevant to our collection:
+If you do not have a Bulkload Specimen Data sheet, begin with the Bulkload Builder.
 
-    Required
-    Coordinate Meta
-    DMS Coordinates
-    D.d Coordinates
-    Identifiers
-    Agents
-    Parts
-    Attributes
+**Bulkload Builder:** The first small table is the groups of fields available to use.
 
-    The Rest
+1. Select which ones you want to save time on selecting individual fields in the larger table below. The following are the groups most relevant to our collection:
+* Required
+* Coordinate Meta
+* DMS Coordinates
+* D.d Coordinates
+* Identifiers
+* Agents
+* Parts
+* Attributes
+* The Rest
 
-    From the larger table, you will see the fields that were selected as part of the group selected above. Those that were not selected and need to be are as follows:
-    DEC_LAT
+From the larger table, you will see the fields that were selected as part of the group selected above.
+2. Those that were not selected and need to be are as follows:
+* DEC_LAT
+* DEC_LONG
 
-    DEC_LONG
+There are some fields that will never be used four our collection’s purposes and therefore do not need to be in your file. 3. So, **unselect** the following:
+* LOADED
+* LATMIN
+* LATSEC
+* LATDIR
+* LONGMIN
+* LONGSEC
+* LONGDIR
+* MAXIMUM_ELEVATION
+* MINIMUM_ELEVATION
+* ORIG_ELEV_UNITS
+* FLAGS
+* MIN_DEPTH
+* MAX_DEPTH
+* DEPTH_UNITS
+* LOCALITY_NAME
+* COLLECTING_EVENT_NAME You will want to keep the format in CSV. That is the type of file Arctos works with.
 
-    There are some fields that will never be used four our collection’s purposes and therefore do not need to be in your file. So, unselect the following:
-    LOADED
-    LATMIN
-    LATSEC
-    LATDIR
-    LONGMIN
-    LONGSEC
-    LONGDIR
-    MAXIMUM_ELEVATION
-    MINIMUM_ELEVATION
-    ORIG_ELEV_UNITS
-    FLAGS
-    MIN_DEPTH
-    MAX_DEPTH
-    DEPTH_UNITS
-    LOCALITY_NAME
-
-    COLLECTING_EVENT_NAME You will want to keep the format in CSV. That is the type of file Arctos works with.
-
-    Now click on “Download Template” located below the small table and above the large table.
-    Your file will automatically be put into your computer’s downloads.
+Now click on “Download Template” located below the small table and above the large table.
+Your file will automatically be put into your computer’s downloads.
 
 Helpful Hints: • Any header can be deleted, added, or rearranged in the excel sheet manually. • BUT BE CAREFUL! Be sure edited cells do not have an invisible lead or end, otherwise Arctos will reject it. • Open your new Bulkloader template and review the headers. • You may notice it has a large number of fields for parts, attributes, collector, etc. These are there only if you need them. You may or may not use them all and that is ok. They can be left blank. • IT IS VERY HELPFUL TO HAVE THE SINGLE DATA ENTRY PAGE OPEN WHILE ENTERING DATA INTO THE BULKLOAD DATA SHEET. o Much of the bulkloader works off of the single data sheet and many things are “text sensitive”, meaning Arctos will not accept your file if something does not already exist within Arctos (ie; agents, parts, attributes, etc) OR if something is spelled incorrectly. • Agents can be listed as “unknown” if it is absolutely necessary. • If no Catalog Number has been previously assigned; o Leave the CAT_NUM blank if you want Arctos to automatically assign the next available catalog number. o WARNING! This does not always work. When trying to fill a gap in the available catalog numbers, it is wise to view what is available and enter them manually. Otherwise you will have to either email the head janitor of Arctos to ask for the records to be deleted, or do each one manually via the “Other ID” tab in edit mode. Excel Helpful Hints: • Excel likes dates to be in the (mm-dd-yyyy) format, whereas Arctos likes them to be in (yyyy-mm-dd) format. Excel will also re-format the date back to how it likes if you close and re-open the file. To change the date format at any point, do the following: o In the Home tab of excel in the “Number” section there will be a drop menu. With the cell(s) you need selected, click the drop menu and scroll to the bottom and select Text. This tells excel to stop assuming it knows what to do with the date and keep it the way you want it. o Another way to do this, which is especially helpful with a re-opened file, is to again, select the cell(s) you want and click the drop down menu in the “Number” section of the Home tab. • Select “more number formats” at the very bottom. • If “date” is not already selected, do so and it will bring up all the different formats for dates. • In the “Locale (location)” drop down menu, select “English (South Africa)” • South Africa is your new best friend because they have the date format that you need. Select “yyyy-mm-dd” format and click ok. • Your highlighted cell(s) should automatically change to Arctos date format. • Woot!
 
