@@ -1,9 +1,9 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 
+#### The Issue Process
 Improvements to Arctos can come from any Arctos user. Suggested improvements can include simple coding bug fixes, the addition/deletion of data fields or menu items, new forms/buttons/functions to streamline collection processes - anything that will help Arctos users better manage and access Arctos data/specimens/objects.
 
-#### The Issue Process
-Changes to Arctos are submitted, discussed, prioritized, and tracked to completion using [GitHub](https://github.com). Once an Issue is created it will be reviewed by the Arctos Advisory Committee. Issues that do not require a discussion (bug fixes or broken forms/functions) will be resolved by Arctos programmers. An Issue requiring discussion will be considered by the Arctos Advisory Committee, the Issue author, and other interested users (Issues and discussions are open to all). The discussion of an Issue occurs within the comments of the Issue.
+Changes to Arctos are submitted, discussed, prioritized, and tracked to completion using [GitHub](https://github.com). Once an Issue is created it will be reviewed by the Arctos Advisory Committee. Issues that do not require a discussion (bug fixes or broken forms/functions) will be resolved by Arctos programmers. An Issue requiring discussion will be considered by the Arctos Advisory Committee, the Issue author, and other interested users - Issues and discussions are open to all. The discussion of an Issue occurs within the comments of the Issue.
 
 #### How to File an Issue
 To file an Issue you will need to create a username and login to Github, but you can view and search current Arctos Issues here, <https://github.com/ArctosDB/arctos/issues>.
