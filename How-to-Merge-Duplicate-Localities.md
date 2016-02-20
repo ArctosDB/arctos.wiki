@@ -3,4 +3,4 @@ If you notice that there are many localities that have the same specific localit
 * Fill in the Specific Locality field and click “Search”.
 * Under one of the localities you want to merge click “check for duplicates”.
 * Scroll down till you see the "merge checked localities with this locality" button.
-* Check the ones you want merged (which is typically all of them unless you have some specific reason not to) and click “merge checked localities with this locality”.
+* Check the ones you want merged (which is typically all of them unless you have some specific reason not to) and click “merge checked localities with this locality”. (Note: I was unable to merge localities, possibly due to a lack of permission to do so, so I couldn't verify this methodology. Please doublecheck to make sure this methodology is correct, and see to it that higher level users are able to merge duplicate localities. -written by Gordon Lau)
