@@ -1,4 +1,4 @@
-####**MANUALLY**
+####**Manually**
 
 This is the method most commonly used for large accessions when a spreadsheet from the collector or curator is supplied. These spreadsheets will often contain the latitude, longitude, and max error, so this can be a huge timesaver. Even though this saves you the trouble of having to georeference the locality, it never hurts to double-check that the supplied information is correct.
 * From the specimen page, click the link labeled “Locality”. Most of the relevant changes we will be concerned with can be accessed from this link.
@@ -15,7 +15,7 @@ Make a note of all the information displayed above. In addition to ensuring you 
 * Although you are done editing the locality itself, there are still a few more steps to go through. Scroll down again to find the table titled “Events using this Locality”. The events tied to the locality have not yet had the information updated, but it is easily accomplished by clicking on the blue button labelled “Update all events to use locality coordinates”. Doing so will open a new page. Clicking on the tan button will apply the new coordinates to the events and bring you back to the Edit Locality page.
 * The last step is to return to the obnoxious red box and update the verification status to checked by curator. Once that is done, you have successfully updated the locality information for all the specimens associated with it.
 
-####**USING GEOLOCATE**
+####**Using GeoLocate**
 More often than not, you will be working with individual or small numbers of specimens. In these cases, you may not have a handy spreadsheet to reference for coordinates or error. You can use an external source such as Google Maps or ACME Mapper, or you can use the handy GeoLocate applet on the Edit Locality page. For a review of best georeferencing practices, consult the georeferencing tutorial.
 * You may have noticed the “Georeference with GeoLocate” button earlier. It is one of the four teal buttons near the bottom of the locality box.
 * Clicking the button will open up the applet. GeoLocate will try to automatically georeference the locality. Be warned: it is almost always incorrect. 
