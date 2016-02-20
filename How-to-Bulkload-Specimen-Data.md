@@ -6,6 +6,7 @@ If you do not have a Bulkload Specimen Data sheet, begin with the Bulkload Build
 **Bulkload Builder:**
 The first small table is the groups of fields available to use.  
 1. Select which ones you want to save time on selecting individual fields in the larger table below.
+
 The following are the groups most relevant to our collection: 
 * Required
 * Coordinate Meta
@@ -22,25 +23,25 @@ The following are the groups most relevant to our collection:
 * DEC_LONG
 
 3. There are some fields that will never be used four our collection’s purposes and therefore do not need to be in your file.
-So…unselect the following:
+So, **unselect** the following:
  
-•	LOADED
-•	LATMIN
-•	LATSEC
-•	LATDIR
-•	LONGMIN
-•	LONGSEC
-•	LONGDIR
-•	MAXIMUM_ELEVATION
-•	MINIMUM_ELEVATION
-•	ORIG_ELEV_UNITS
-•	FLAGS
-•	MIN_DEPTH
-•	MAX_DEPTH
-•	DEPTH_UNITS
-•	LOCALITY_NAME
-•	COLLECTING_EVENT_NAME
- 
+* LOADED
+* LATMIN
+* LATSEC
+* LATDIR
+* LONGMIN
+* LONGSEC
+* LONGDIR
+* MAXIMUM_ELEVATION
+* MINIMUM_ELEVATION
+* ORIG_ELEV_UNITS
+* FLAGS
+* MIN_DEPTH
+* MAX_DEPTH
+* DEPTH_UNITS
+* LOCALITY_NAME
+* COLLECTING_EVENT_NAME
+
 	You will want to keep the format in CSV. That is the type of file Arctos works with.
 4.	Now click on “Download Template” located below the small table and above the large table. 
 5.	Your file will automatically be put into your computer’s downloads. 
