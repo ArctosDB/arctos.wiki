@@ -3,7 +3,7 @@
 
 [**Helpful Introduction**](https://github.com/ArctosDB/arctos/wiki/Helpful-Introduction)
 
-[**How to Assign Specimens to Positions Within a Container**](https://github.com/ArctosDB/arctos/wiki/How to assign specimens or specimen holders (e.g. cryovials) to positions within a container)
+[**How to assign specimens or specimen holders (e.g. cryovials) to positions within a container**](https://github.com/ArctosDB/arctos/wiki/How to assign specimens or specimen holders (e.g. cryovials) to positions within a container)
 
 [**How to Bulkload Barcodes to Specimen Parts**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
