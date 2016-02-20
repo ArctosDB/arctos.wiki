@@ -1,6 +1,5 @@
 ![](https://github.com/ArctosDB/arctos/blob/master/tutorial_images/arctoscolorbanner.png)
 Introduction to Arctos
-<iframe width="560" height="315" src="https://www.youtube.com/embed/1iPMazni3FA" frameborder="0" allowfullscreen></iframe>
 **About Arctos**  
 Arctos is a multidisciplinary museum based management information system for natural history collections. It combines collection management with public web presence in order to explicitly demonstrate collection usage and integrate with other web services. Arctos is intended to be used by collection managers, curators, collection users, scientists, and anyone interested in collection records.
 
