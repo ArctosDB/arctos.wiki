@@ -8,17 +8,17 @@ Use the Arctos drop-down menus to select Manage Data > Object Tracking > Create 
 
 * Create a CSV (comma delimited) file with column headers that match the fields shown in the table on the page that comes up.
 
-   * “Container_Type” - Choose the most appropriate container type that represents how the barcodes will be used in your collection. For example, if the barcode series that you are uploading will be used for tissue vials, select "cryovial label".  If the barcode will be used for whole specimens, select "specimen label".  Specimens and their parts are not containers and therefore are not on this list. Nor are specific types of containers, which will be associated with a given barcode when it is assigned later to a particular specimen.
+   * **Container_Type** - Choose the most appropriate container type that represents how the barcodes will be used in your collection. For example, if the barcode series that you are uploading will be used for tissue vials, select "cryovial label".  If the barcode will be used for whole specimens, select "specimen label".  Specimens and their parts are not containers and therefore are not on this list. Nor are specific types of containers, which will be associated with a given barcode when it is assigned later to a particular specimen.
 
-   * “Label” – This can be the same as “Barcode" but could also include descriptive text.
+   * **Label**– This can be the same as “Barcode" but could also include descriptive text.
 
-   * “Barcode” - Choose a set of barcodes to use. Be sure to include their correct prefix. Usually this is already on the barcode itself, e.g., “NMU” if the barcode is NMU10000, NMU10001, etc.
+   * **Barcode** - Choose a set of barcodes to use. Be sure to include their correct prefix. Usually this is already on the barcode itself, e.g., “NMU” if the barcode is NMU10000, NMU10001, etc.
 
-   * “Institution_Acronym” - Indicate the acronym used by Arctos for your institution (e.g., MSB, NMU). 
+   * **Institution_Acronym** - Indicate the acronym used by Arctos for your institution (e.g., MSB, NMU). 
 
-   * "Description" - This provides an optional space to expand on "Label" if that is helpful in your application.
+   * **Description** - This provides an optional space to expand on "Label" if that is helpful in your application.
 
-   * "Container_Remarks" - This provides an optional space to provide further description of the container.
+   * **Container_Remarks** - This provides an optional space to provide further description of the container.
 
 * Click the "Choose File" button to browse to and select your CSV file.  Then click the "Upload this File" button.
 
