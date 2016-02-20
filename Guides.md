@@ -3,6 +3,8 @@
 
 [**Helpful Introduction**](https://github.com/ArctosDB/arctos/wiki/Helpful-Introduction)
 
+[**How to Assign a Barcode to an Individual Specimen**](https://github.com/ArctosDB/arctos/wiki/How to Assign a Barcode to an Individual Specimen)
+
 [**How to Bulkload Barcodes to Specimen Parts**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
 
 [**How to Bulkload Specimen Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Specimen-Data)
@@ -14,8 +16,6 @@
 [**How to Create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
 
 [**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-create,-edit,-and-find-loans)
-
-[**How to Assign a Barcode to an Individual Specimen**](https://github.com/ArctosDB/arctos/wiki/How to Assign a Barcode to an Individual Specimen)
 
 [**How to Edit Catalog Numbers for Individual Specimens**](https://github.com/ArctosDB/arctos/wiki/How to Edit Catalog Numbers for Individual Specimens)
 
