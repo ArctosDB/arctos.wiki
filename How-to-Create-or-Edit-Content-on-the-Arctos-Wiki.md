@@ -3,12 +3,12 @@
 # How to Add Content to the Arctos Wiki
 
 ## I. Edit or Create Text:
- 1) Login to GitHub. 
- 2) Need to have Owner privileges; file an issue on GitHub to gain access. 
- 3) go to Edit. 
- 4) Please add the Arctos header to all new Wiki Pages. 
- 5) Get text block, edit as needed, using icon edit tools and headers (h1,h2 etc) at top of text box. 
- 6) Save.
+1. Login to GitHub. 
+* Need to have Owner privileges; file an issue on GitHub to gain access. 
+* Go to Edit. 
+* Please add the Arctos header to all new Wiki Pages. 
+* Get text block, edit as needed, using icon edit tools and headers (h1,h2 etc) at top of text box. 
+* Save.
 
 ## II. Add Images:
 First, give the image a URL: 
