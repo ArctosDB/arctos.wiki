@@ -6,5 +6,3 @@
 [**How to Create a New Collecting Event, Mainly for Media**](https://github.com/ArctosDB/arctos/wiki/How-to-Create-a-New-Collecting-Event,-Mainly-for-Media)
 
 [**How to Create, Edit, and Find Loans**](https://github.com/ArctosDB/arctos/wiki/How-to-Create,-Edit,-and-Find-Loans)
-
-[**How to Manually Barcode a Single Part**](https://github.com/ArctosDB/arctos/wiki/How to manually barcode a single part)
