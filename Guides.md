@@ -3,15 +3,7 @@
 
 [**Helpful Introduction**](https://github.com/ArctosDB/arctos/wiki/Helpful-Introduction)
 
-[**How to Assign a Barcode to an Individual Specimen**](https://github.com/ArctosDB/arctos/wiki/How to Assign a Barcode to an Individual Specimen)
-
-[**How to Bulkload Barcodes to Specimen Parts**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Barcodes-to-Specimen-Parts)
-
-[**How to Bulkload Specimen Data**](https://github.com/ArctosDB/arctos/wiki/How-to-Bulkload-Specimen-Data)
-
 [**How to Create a New Collecting Event, Mainly for Media**](https://github.com/ArctosDB/arctos/wiki/How-to-Create-a-New-Collecting-Event,-Mainly-for-Media)
-
-[**How to Create a New Locality**](https://github.com/ArctosDB/arctos/wiki/How-to-Create-a-New-Locality)
 
 [**How to Create Agents**](https://github.com/ArctosDB/arctos/wiki/How-to-create-agents)
 
