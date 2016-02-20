@@ -18,9 +18,9 @@ The following are the groups most relevant to our collection:
 * Attributes
 * The Rest
 
-2. From the larger table, you will see the fields that were selected as part of the group selected above. Those that were not selected and need to be are as follows:
-* DEC_LAT
-* DEC_LONG
+1. 1. 1. 2. From the larger table, you will see the fields that were selected as part of the group selected above. Those that were not selected and need to be are as follows:
+1. 1. 1. * DEC_LAT
+1. 1. 1. * DEC_LONG
 
 3. There are some fields that will never be used four our collection’s purposes and therefore do not need to be in your file.
 So, **unselect** the following:
