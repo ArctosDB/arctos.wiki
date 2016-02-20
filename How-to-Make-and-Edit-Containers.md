@@ -14,10 +14,15 @@ Use the Arctos drop-down menus to select Manage Data > Object Tracking > Create 
 
    * “Barcode” - Choose a set of barcodes to use. Be sure to include their correct prefix. Usually this is already on the barcode itself, e.g., “NMU” if the barcode is NMU10000, NMU10001, etc.
 
-   * “Institution_Acronym” - The acronym used by Arctos for your institution (e.g., MSB, NMU)
+   * “Institution_Acronym” - Indicate the acronym used by Arctos for your institution (e.g., MSB, NMU). 
 
+   * "Description" - This provides an optional space to expand on "Label" if that is helpful in your application.
 
-2.	Click “Create Series” and it should navigate to a confirmation page that tells you the containers have been successfully uploaded. 
+   * "Container_Remarks" - This provides an optional space to provide further description of the container.
+
+* Click the "Choose File" button to browse to and select your CSV file.  Then click the "Upload this File" button.
+
+* Click “Create Series” to navigate to a confirmation page that tells you the containers have been successfully uploaded. 
 
 
 ***
