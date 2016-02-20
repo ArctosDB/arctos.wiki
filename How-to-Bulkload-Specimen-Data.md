@@ -7,7 +7,7 @@ If you do not have a Bulkload Specimen Data sheet, begin with the Bulkload Build
 The first small table is the groups of fields available to use.  
 1. Select which ones you want to save time on selecting individual fields in the larger table below.
 
-The following are the groups most relevant to our collection: 
+The following are the groups most relevant to our collection:
 * Required
 * Coordinate Meta
 * DMS Coordinates
