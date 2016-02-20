@@ -1,23 +1,24 @@
-Bulkloading Specimen Data
-Enter Data > Bulkloader > Bulkload Builder
-	If you do not have a Bulkload Specimen Data sheet, begin with the Bulkload Builder.
+###**Bulkloading Specimen Data**
 
-Bulkload Builder:
+**Enter Data > Bulkloader > Bulkload Builder**
+If you do not have a Bulkload Specimen Data sheet, begin with the Bulkload Builder.
+
+**Bulkload Builder:**
 The first small table is the groups of fields available to use. 
-1.	Select which ones you want to save time on selecting individual fields in the larger table below.
+1. Select which ones you want to save time on selecting individual fields in the larger table below.
 The following are the groups most relevant to our collection: 
-•	Required
-•	Coordinate Meta
-•	DMS Coordinates
-•	D.d Coordinates
-•	Identifiers
-•	Agents
-•	Parts
-•	Attributes
-•	The Rest 
+* Required
+* Coordinate Meta
+* DMS Coordinates
+* D.d Coordinates
+* Identifiers
+* Agents
+* Parts
+* Attributes
+* The Rest 
  
-2.	From the larger table, you will see the fields that were selected as part of the group selected above. Those that were not selected and need to be are as follows:
-•	DEC_LAT 
+2. From the larger table, you will see the fields that were selected as part of the group selected above. Those that were not selected and need to be are as follows:
+* DEC_LAT 
 •	DEC_LONG
 3.	There are some fields that will never be used four our collection’s purposes and therefore do not need to be in your file.
 So…unselect the following:
