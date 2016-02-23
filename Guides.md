@@ -2,5 +2,3 @@
 ### Here are links to guides for a variety of tasks in Arctos:
 
 [**Helpful Introduction**](https://github.com/ArctosDB/arctos/wiki/Helpful-Introduction)
-
-[**How to Create a New Collecting Event, Mainly for Media**](https://github.com/ArctosDB/arctos/wiki/How-to-Create-a-New-Collecting-Event,-Mainly-for-Media)
