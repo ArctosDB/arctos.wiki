@@ -68,7 +68,7 @@ This structure supports queries by identification, taxonomy, or any combination 
 * [Caribou (in one collection)](http://goo.gl/rzfxVK)
 * [Parka made of Caribou ("Rangifer tarandus")](http://goo.gl/iuJvLC)
 * [Parka made of Cervidae (higher classification)](http://goo.gl/eCYhuu)
-* [Parka made of Caribou (common name) (higher classification)](http://goo.gl/LVbQfV)
+* [Parka made of Caribou (common name)](http://goo.gl/LVbQfV)
 * [Mink (by an "unaccepted synonym")](http://goo.gl/ojx5KR)
 
 ## HowTo
