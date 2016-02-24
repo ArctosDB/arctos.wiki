@@ -52,7 +52,7 @@ Other items may have straightforward links to taxonomies, but also have cultural
 
 It is important to stress that collection type is a poor indicator of the nature of an item. Vertebrate collections occasionally catalog culturally-important materials, and Arctos uniquely provides a cultural pathway to this material.
 
-* [Hydrodamalis gigas](http://arctos.database.museum/guid/UAM:Mamm:63998)
+* [Hydrodamalis gigas (worked rib)](http://arctos.database.museum/guid/UAM:Mamm:63998)
 
 ### Complex associations
 
@@ -62,11 +62,14 @@ Cultural objects are often created of diverse materials, and Arctos provides a p
 
 ## Discoverability
 
-This structure supports queries by identification, taxonomy, or any combination thereof.
+This structure supports queries by identification, taxonomy, or any combination thereof. In addition to directly-assigned taxa, it is possible to query the Arctos taxonomy structure which supports collection-assigned hierarchies, hierarchies retrieved from GlobalNames.org, common names, and taxon relationships.
 
 * [Parkas](http://goo.gl/cQjr6f)
 * [Caribou (in one collection)](http://goo.gl/rzfxVK)
-* [Parka made of Caribou](http://goo.gl/rzfxVK)
+* [Parka made of Caribou ("Rangifer tarandus")](http://goo.gl/iuJvLC)
+* [Parka made of Cervidae (higher classification)](http://goo.gl/eCYhuu)
+* [Parka made of Caribou (common name) (higher classification)](http://goo.gl/LVbQfV)
+* [Mink (by an "unaccepted synonym")](http://goo.gl/ojx5KR)
 
 
 
