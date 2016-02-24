@@ -71,8 +71,11 @@ This structure supports queries by identification, taxonomy, or any combination 
 * [Parka made of Caribou (common name) (higher classification)](http://goo.gl/LVbQfV)
 * [Mink (by an "unaccepted synonym")](http://goo.gl/ojx5KR)
 
+## HowTo
 
+Simply click the Identification tab from any specimen, type a (partial) taxon name in Associated Taxa, click Add a Row and repeat as necessary, then save. 
 
+To get the most value from taxonomy linkages, create better taxonomy information in Arctos. Add taxon relationships or common names, edit classifications to include more or better higher-level information, or encourage sources of taxonomy information to contribute to GlobalNames. Note that these tasks are shared not just across Arctos collections, but also across the Internet via GlobalNames. [Cultural items made from Cetartiodactyla](http://arctos.database.museum/SpecimenResults.cfm?taxon_name=Cetartiodactyla&collection_id=76) are discoverable because of a [taxon term imported from National Center for Biotechnology Information](http://arctos.database.museum/name/alces%20alces#NCBI) and included in no "local" classifications, for example.
  
 
 
