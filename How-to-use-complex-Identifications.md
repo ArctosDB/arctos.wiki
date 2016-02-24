@@ -6,11 +6,11 @@ Arctos provides for the ability to link identifications (what a thing is called)
 
 ## Taxonomy
 
-Note that Arctos taxonomies have no imposed limitations; these instructions work equally well for biological, mineral, or cultural taxonomies. Note also that Arctos is unique in fully separating taxonomy (e.g., published and accepted-as-names terms) from identifications; in all other known systems these data are [https://en.wikipedia.org/wiki/Confounding](confounded) and therefore cannot both accurately represent the known information and maintain formality. Arctos can.
+Note that Arctos taxonomies have no imposed limitations; these instructions work equally well for biological, mineral, or cultural taxonomies. Note also that Arctos is unique in fully separating taxonomy (e.g., published and accepted-as-names terms) from identifications; in all other known systems these data are [confounded](https://en.wikipedia.org/wiki/Confounding) and therefore cannot both accurately represent the known information and maintain formality. Arctos can.
 
 ## The Exception
 
-Arctos (purposefully) contains precisely one informal taxonomic term, "unidentifiable." Please consider the scale of Arctos when using this term; anything cataloged in a bird collection can probably be identified as "Animalia," which is infinitely more precise than "unidentifiable," for example. (That is, knowing that an object is **not** a virus, redwood, rock, video recording, or manufactured item - all of which occur in Arctos - is a very valuable thing.)
+Arctos (purposefully) contains precisely one informal taxonomic term, "unidentifiable." Please consider the scale of Arctos when using this term; anything cataloged in a bird collection can probably be identified as "Animalia," which is drastically more precise than "unidentifiable," for example. (That is, knowing that an object is **not** a virus, redwood, rock, video recording, or manufactured item - all of which occur in Arctos - is a very valuable thing.)
 
 ## Normal Stuff
 
@@ -26,7 +26,7 @@ In cultural collections, informal identification strings are the norm; there is 
 
 ## Biological Implications
 
-Cultural items are often made of material which is extremely valuable from a natural history perspective, including extinct species (such as mammoth) and items of great age representing pre-nuclear and pre-industrial collecting activity. These data have traditionally been cataloged as cultural items in cultural collections, and have been generally inaccessible to the natural history community. Arctos uniquely provides the mechanism to simultaneously represent these objects both as items of cultural value and items of biological or ecological value.
+Cultural items are often made of material which is extremely valuable from a natural history perspective, including extinct species (such as mammoth) and items of significant age representing pre-nuclear and pre-industrial collecting activity. These data have traditionally been cataloged as cultural items in cultural collections, and have been generally inaccessible to the natural history community. Arctos uniquely provides the mechanism to simultaneously represent these objects both as items of cultural value and items of biological or ecological value.
 
 ## Examples
 
@@ -67,15 +67,16 @@ This structure supports queries by identification, taxonomy, or any combination 
 * [Parkas](http://goo.gl/cQjr6f)
 * [Caribou (in one collection)](http://goo.gl/rzfxVK)
 * [Parka made of Caribou ("Rangifer tarandus")](http://goo.gl/iuJvLC)
-* [Parka made of Cervidae (higher classification)](http://goo.gl/eCYhuu)
+* [Parka made of Cervidae](http://goo.gl/eCYhuu), a [taxon term from a local classification](http://arctos.database.museum/name/Rangifer%20tarandus#Arctos)
 * [Parka made of Caribou (common name)](http://goo.gl/LVbQfV)
+* [Cultural items made from Cetartiodactyla](http://arctos.database.museum/SpecimenResults.cfm?taxon_name=Cetartiodactyla&collection_id=76), a [taxon term imported from National Center for Biotechnology Information](http://arctos.database.museum/name/alces%20alces#NCBI)
 * [Mink (by an "unaccepted synonym")](http://goo.gl/ojx5KR)
 
 ## HowTo
 
 Simply click the Identification tab from any specimen, type a (partial) taxon name in Associated Taxa, click Add a Row and repeat as necessary, then save. 
 
-To get the most value from taxonomy linkages, create better taxonomy information in Arctos. Add taxon relationships or common names, edit classifications to include more or better higher-level information, or encourage sources of taxonomy information to contribute to GlobalNames. Note that these tasks are shared not just across Arctos collections, but also across the Internet via GlobalNames. [Cultural items made from Cetartiodactyla](http://arctos.database.museum/SpecimenResults.cfm?taxon_name=Cetartiodactyla&collection_id=76) are discoverable because of a [taxon term imported from National Center for Biotechnology Information](http://arctos.database.museum/name/alces%20alces#NCBI) and included in no "local" classifications, for example.
+To get the most value from taxonomy linkages, create better taxonomy information in Arctos. Add taxon relationships or common names, edit classifications to include more or better higher-level information, or encourage sources of taxonomy information to contribute to GlobalNames. Note that these tasks are shared not just across Arctos collections, but also across the Internet via GlobalNames.
  
 
 
