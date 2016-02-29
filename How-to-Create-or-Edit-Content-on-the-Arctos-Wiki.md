@@ -13,7 +13,7 @@
 
 ## II. Add Images:
 First, give the image a URL: 
-Go back out to GitHub Home and go to Code: find folder named Tutorial_images. Open folder. Click upload files.
+Go to https://github.com/ArctosDB/documentation-wiki/tree/master/tutorial_images. Click upload files.
 Drag and drop. Click on desired image, copy URL.
 
 Back to Text box: 
