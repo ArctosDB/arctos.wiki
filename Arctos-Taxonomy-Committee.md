@@ -15,6 +15,8 @@ The **Arctos Taxonomy Committee** does not currently create a meeting agenda. Th
 ### 2021
 Member | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec 
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- 
-Teresa J. Mayfield-Meyer | X | X | X | X | X | X | X | X | X | X | X | 
+Teresa J. Mayfield-Meyer |X|X|X|X|X|X|X|X|X|X|X| 
+Phyllis Sharp |X|X|X|X|X|X|X|X|X|X|X| 
+Adiel Klompmaker |X|X|X|X|X|X|X|X|X|X|| 
 
 
