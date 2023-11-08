@@ -5,6 +5,7 @@ Graphic specifications for collection logos:
  - width is variable but best if less than 200px
  - size of file: 20-40kb, max 50kb
  - format: can be any web friendly format, e.g., JPEG, GIF, or PNG if a transparent background.
+
 Tips: resize and reformat in Photoshop or similar software. Best if starting from high res vector file, e.g., SVG or EPS
 
-Contact the officers and Arctos staff for help and guidance.
+Contact the Arctos officers and staff for help and guidance.
